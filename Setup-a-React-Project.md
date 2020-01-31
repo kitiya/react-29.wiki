@@ -1,13 +1,35 @@
-### Create a React App
+## Create a React App
 ```
-$ npx create-react-app react-artist
+$ npx create-react-app react-29
 ```
 
-### Installing React Router
+or using `dot` if inside a project folder
+```
+$ npx create-react-app .
+```
+
+### File setup
+* Delete all files but `index.js` in the `src` folder
+
+#### Update `index.js` file
+``` jsx
+import React from "react";
+import ReactDOM from "react-dom";
+
+const App = () => <div>Hello World</div>;
+
+ReactDOM.render(<App />, document.getElementById("root"));
+```
+
+## Installing Dependencies
+### React Router
 ```
 $ npm install --save react-router-dom
 ```
-
+### Installing axios
+```
+$ npm install --save axios
+```
 ### To run a client in an alternate port
 Update the `package.json` file
 ```
@@ -18,13 +40,8 @@ Update the `package.json` file
     "eject": "react-scripts eject"
   },
 ```
-### Installing axios
-```
-$ npm install --save axios
-```
----
-### JSON Server
----
+
+## JSON Server
 #### Installing the JSON server
 ```
 $ npm install -g json-server
