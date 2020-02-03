@@ -8,6 +8,8 @@
 * [The Complete Introduction to React](https://jscomplete.com/learn/complete-intro-react)
   *[Making components reusable](https://jscomplete.com/learn/complete-intro-react#making-components-reusable)
 
+* [React Commonly Faced Problems](https://jscomplete.com/learn/react-beyond-basics/react-cfp)
+
 ## Router
 * [How to Create an Active className Navbar using React and React Router](https://medium.com/@rdomanoel/how-to-create-an-active-classname-navbar-using-react-and-react-router-70d890c9b58e)
 
