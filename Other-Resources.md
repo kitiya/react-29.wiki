@@ -17,3 +17,4 @@
 
 ## Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
+* [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
