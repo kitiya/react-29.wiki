@@ -15,7 +15,9 @@
 * [How to Create an Active className Navbar using React and React Router](https://medium.com/@rdomanoel/how-to-create-an-active-classname-navbar-using-react-and-react-router-70d890c9b58e)
 
 
-
 ## Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
+
+# Jobs Search
+* [A Career Switcher’s Guide to Landing Your Dream Tech Job by David Tian](https://www.freecodecamp.org/news/career-switchers-guide-to-your-dream-tech-job/)
