@@ -169,3 +169,31 @@ class Contact extends React.Component {
 }
 export default Contact
 ```
+
+# [`withRouter`](https://github.com/ReactTraining/react-router/blob/e634f0bad7796d128a4c4e2c4678487dd7256be2/packages/react-router/docs/api/withRouter.md)
+You can get access to the [`history`](https://github.com/ReactTraining/react-router/blob/e634f0bad7796d128a4c4e2c4678487dd7256be2/packages/react-router/docs/api/withRouter.md) object's properties and the closest [`<Route>`](https://github.com/ReactTraining/react-router/blob/e634f0bad7796d128a4c4e2c4678487dd7256be2/packages/react-router/docs/api/Route.md)'s [`match`](https://github.com/ReactTraining/react-router/blob/e634f0bad7796d128a4c4e2c4678487dd7256be2/packages/react-router/docs/api/match.md) via the `withRouter` higher-order component. `withRouter` will pass updated `match`, `location`, and `history` props to the wrapped component whenever it renders.
+
+```jsx
+import React from "react";
+import PropTypes from "prop-types";
+import { withRouter } from "react-router";
+
+// A simple component that shows the pathname of the current location
+class ShowTheLocation extends React.Component {
+  static propTypes = {
+    match: PropTypes.object.isRequired,
+    location: PropTypes.object.isRequired,
+    history: PropTypes.object.isRequired
+  };
+
+  render() {
+    const { match, location, history } = this.props;
+
+    return <div>You are now at {location.pathname}</div>;
+  }
+}
+
+// Create a new component that is "connected" (to borrow redux
+// terminology) to the router.
+const ShowTheLocationWithRouter = withRouter(ShowTheLocation);
+```
