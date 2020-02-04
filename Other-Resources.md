@@ -10,14 +10,19 @@
 
 * [React Commonly Faced Problems](https://jscomplete.com/learn/react-beyond-basics/react-cfp)
 
-## Router
+# Router
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
 * [How to Create an Active className Navbar using React and React Router](https://medium.com/@rdomanoel/how-to-create-an-active-classname-navbar-using-react-and-react-router-70d890c9b58e)
 
 
-## Styles, CSS
+# Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
+
+* [UI Gradients](https://uigradients.com/)
+
+# Server
+* [JSON Server](https://github.com/typicode/json-server)
 
 # Jobs Search
 * [A Career Switcher’s Guide to Landing Your Dream Tech Job by David Tian](https://www.freecodecamp.org/news/career-switchers-guide-to-your-dream-tech-job/)
