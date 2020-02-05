@@ -46,4 +46,10 @@ There are five different position values:
 * `absolute`
 * `sticky`
 
-Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. The position property can be used (depending on the position value) to arrange elements relative to its current position, its containing element, or the browser viewport.
+Elements are then positioned using the following properties:
+* `top`
+* `bottom`
+* `left`
+* `right`
+
+However, these properties will not work unless the `position` property is set first. The `position` property can be used (depending on the position value) to arrange elements relative to its current position, its containing element, or the browser viewport.
