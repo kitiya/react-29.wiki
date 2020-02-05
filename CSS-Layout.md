@@ -1,0 +1,37 @@
+# The box model properties
+The CSS box model is essentially a box that wraps around every HTML element. It consists of: margins, borders, padding, and the actual content. The image below illustrates the box model:
+
+![box_model](https://upload.wikimedia.org/wikipedia/commons/7/7a/Boxmodell-detail.png)
+### The Box Model Fix
+``` css
+html {
+  box-sizing: border-box;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+```
+
+# The `display` Property
+The `display` property specifies if/how an element is displayed. It is the most important CSS property for controlling layout.
+
+### Syntax
+```css
+display: value;
+```
+#### Property Values
+* block
+* inline
+* inline-block
+* contents
+* flex
+* grid
+* none
+* etc...
+
+### Difference between `display:none` and `visiblity: hidden`
+
+* `visibility:hidden` hides the element, but it still takes up space in the layout.
+* `display:none` removes the element from the document. It does not take up any space.
+* [Example from w3schools.com](https://www.w3schools.com/css/tryit.asp?filename=trycss_display)
