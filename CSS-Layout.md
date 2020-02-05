@@ -35,3 +35,15 @@ display: value;
 * `visibility:hidden` hides the element, but it still takes up space in the layout.
 * `display:none` removes the element from the document. It does not take up any space.
 * [Example from w3schools.com](https://www.w3schools.com/css/tryit.asp?filename=trycss_display)
+
+# The `position` Property
+The `position` property specifies the type of positioning method used for an element.
+
+There are five different position values:
+* `static`
+* `relative`
+* `fixed`
+* `absolute`
+* `sticky`
+
+Elements are then positioned using the top, bottom, left, and right properties. However, these properties will not work unless the position property is set first. They also work differently depending on the position value.
