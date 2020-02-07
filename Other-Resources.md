@@ -20,6 +20,7 @@
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
 
 * [UI Gradients](https://uigradients.com/)
+* [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
