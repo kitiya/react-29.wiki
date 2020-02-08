@@ -21,6 +21,7 @@
 
 * [UI Gradients](https://uigradients.com/)
 * [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
+* [SCSS](https://www.youtube.com/watch?v=_a5j7KoflTs)
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
