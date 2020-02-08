@@ -10,6 +10,8 @@
 * [The Complete Introduction to React](https://jscomplete.com/learn/complete-intro-react)
   *[Making components reusable](https://jscomplete.com/learn/complete-intro-react#making-components-reusable)
 
+* [6 Fun React Project Ideas](https://daveceddia.com/react-practice-projects/)
+
 * [React Commonly Faced Problems](https://jscomplete.com/learn/react-beyond-basics/react-cfp)
 
 * [ComIT React](https://github.com/nehero/comit-react)
