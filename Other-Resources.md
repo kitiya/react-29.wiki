@@ -18,10 +18,11 @@
 # Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
+* [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
 
 * [UI Gradients](https://uigradients.com/)
 * [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
-* [SCSS](https://www.youtube.com/watch?v=_a5j7KoflTs)
+* [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
