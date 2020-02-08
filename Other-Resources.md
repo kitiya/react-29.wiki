@@ -14,6 +14,8 @@
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
 * [How to Create an Active className Navbar using React and React Router](https://medium.com/@rdomanoel/how-to-create-an-active-classname-navbar-using-react-and-react-router-70d890c9b58e)
 
+# JavaScript
+* [JavaScript 2020](https://www.youtube.com/playlist?list=PLkwxH9e_vrALlH7D0XLDn2td-uoHqHFxq)
 
 # Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
