@@ -47,12 +47,12 @@ ReactDOM.render(<App />, document.getElementById("root"));
 ```
 $ npm install --save react-router-dom
 ```
-## Installing axios
+## axios
 ```
 $ npm install --save axios
 ```
 
-## Installing React Reveal
+## React Reveal
 [React Reveal](https://www.react-reveal.com/docs/) is an animation framework for React. It's MIT licensed, has a tiny footprint and written specifically for React in ES6. It can be used to create various cool reveal on scroll animations in your application. If you liked this package, don't forget to star the [Github repository](https://github.com/rnosov/react-reveal).
 
 ```
@@ -70,8 +70,25 @@ import Zoom from 'react-reveal/Zoom';
 You should see zooming animation that reveals text inside the tag. If you place this code further down the page you'll see that it'd appear as you scroll down.
 
 
-## Installing React Slick
+## React Slick
 [React slick](https://react-slick.neostack.com/docs/get-started) is a carousel component built with React. It is a react port of **slick carousel**.
+
+```
+$ npm install react-slick --save
+```
+
+#### Install slick-carousel for css and font
+```
+npm install slick-carousel --save
+```
+
+### Include CSS in your project
+``` jsx
+import "~slick-carousel/slick/slick.css"; 
+import "~slick-carousel/slick/slick-theme.css";
+```
+
+Note: Be aware slick-carousel has a peer-dependancy on jQuery which you, or your colleagues may not like to see in your console output, so you can always grab the CSS from there and convert it into any CSS in JS solution that you might be using.
 
 ## To run a client in an alternate port
 Update the `package.json` file
