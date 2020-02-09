@@ -55,7 +55,7 @@ $ npm install --save axios
 Update the `package.json` file
 ```
   "scripts": {
-    "start": "PORT=3001 react-scripts start",
+    "start": "PORT=3003 react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
