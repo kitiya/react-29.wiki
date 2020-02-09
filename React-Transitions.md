@@ -8,3 +8,14 @@
 ```
 npm install react-transition-group --save
 ```
+
+# [Transition](https://reactcommunity.org/react-transition-group/transition)
+
+# [CSSTransition](https://reactcommunity.org/react-transition-group/css-transition)
+
+# [SwitchTransition](https://reactcommunity.org/react-transition-group/switch-transition)
+
+# [TransitionGroup](https://reactcommunity.org/react-transition-group/transition-group)
+
+# Other Resources 
+* [Improve your UI with React Transition Group: A guide with examples](https://blog.logrocket.com/improve-your-ui-with-react-transition-group-999fa35f7cae/)
