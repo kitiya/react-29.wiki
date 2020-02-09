@@ -1,4 +1,4 @@
-## Create a React App
+# Create a React App
 ```
 $ npx create-react-app react-29
 ```
@@ -42,16 +42,39 @@ ReactDOM.render(<App />, document.getElementById("root"));
 </body>
 ```
 
-## Installing Dependencies
-### React Router
+# Installing Dependencies
+## React Router
 ```
 $ npm install --save react-router-dom
 ```
-### Installing axios
+## Installing axios
 ```
 $ npm install --save axios
 ```
-### To run a client in an alternate port
+
+## Installing React Reveal
+[React Reveal](https://www.react-reveal.com/docs/) is an animation framework for React. It's MIT licensed, has a tiny footprint and written specifically for React in ES6. It can be used to create various cool reveal on scroll animations in your application. If you liked this package, don't forget to star the [Github repository](https://github.com/rnosov/react-reveal).
+
+```
+$ npm i react-reveal --save
+```
+
+#### Quick Start
+Import effects from React Reveal to your project. Lets try Zoom effect first:
+
+``` jsx
+import Zoom from 'react-reveal/Zoom';
+```
+Place the following code somewhere in your render method:
+``` jsx
+<Zoom>
+  <p>Markup that will be revealed on scroll</p>
+</Zoom>
+```
+You should see zooming animation that reveals text inside the tag. You can change this text to any JSX you want. If you place this code further down the page you'll see that it'd appear as you scroll down.
+
+
+## To run a client in an alternate port
 Update the `package.json` file
 ```
   "scripts": {
