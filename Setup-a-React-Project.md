@@ -59,20 +59,19 @@ $ npm install --save axios
 $ npm i react-reveal --save
 ```
 
-#### Quick Start
-Import effects from React Reveal to your project. Lets try Zoom effect first:
-
+#### Code Example
 ``` jsx
 import Zoom from 'react-reveal/Zoom';
-```
-Place the following code somewhere in your render method:
-``` jsx
+
 <Zoom>
   <p>Markup that will be revealed on scroll</p>
 </Zoom>
 ```
-You should see zooming animation that reveals text inside the tag. You can change this text to any JSX you want. If you place this code further down the page you'll see that it'd appear as you scroll down.
+You should see zooming animation that reveals text inside the tag. If you place this code further down the page you'll see that it'd appear as you scroll down.
 
+
+## Installing React Slick
+[React slick](https://react-slick.neostack.com/docs/get-started) is a carousel component built with React. It is a react port of **slick carousel**.
 
 ## To run a client in an alternate port
 Update the `package.json` file
