@@ -79,16 +79,26 @@ $ npm install react-slick --save
 
 #### Install slick-carousel for css and font
 ```
-npm install slick-carousel --save
+$ npm install slick-carousel --save
 ```
 
-### Include CSS in your project
+#### Include CSS in your project
 ``` jsx
 import "~slick-carousel/slick/slick.css"; 
 import "~slick-carousel/slick/slick-theme.css";
 ```
 
 Note: Be aware slick-carousel has a peer-dependancy on jQuery which you, or your colleagues may not like to see in your console output, so you can always grab the CSS from there and convert it into any CSS in JS solution that you might be using.
+
+## React Transition Group
+[React Transition Group](https://reactcommunity.org/react-transition-group/) exposes simple components useful for defining entering and exiting transitions. React Transition Group is not an animation library like React-Motion, it does not animate styles by itself. Instead, it exposes transition stages, manages classes and group elements and manipulates the DOM in useful ways, making the implementation of actual visual transitions much easier.
+
+```
+$ npm install react-transition-group --save
+```
+
+
+
 
 ## To run a client in an alternate port
 Update the `package.json` file
