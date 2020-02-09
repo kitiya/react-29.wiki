@@ -119,5 +119,5 @@ $ npm install -g json-server
 
 #### To start the JSON server on an alternate port
 ```
-$ json-server -watch db.json --port 3004
+$ json-server --watch db.json --port 3004
 ```
