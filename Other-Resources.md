@@ -39,5 +39,9 @@
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
 
+# MERN
+* [Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)](https://www.youtube.com/watch?v=7CqJlxBYj-M)
+* [Learn the MERN stack by building an exercise tracker — MERN Tutorial](https://medium.com/@beaucarnes/learn-the-mern-stack-by-building-an-exercise-tracker-mern-tutorial-59c13c1237a1)
+
 # Jobs Search
 * [A Career Switcher’s Guide to Landing Your Dream Tech Job by David Tian](https://www.freecodecamp.org/news/career-switchers-guide-to-your-dream-tech-job/)
