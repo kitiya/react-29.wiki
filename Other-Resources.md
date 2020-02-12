@@ -14,6 +14,9 @@
 
 * [ComIT React](https://github.com/nehero/comit-react)
 
+# Redux
+* [Redux official page](https://redux.js.org/introduction/getting-started)
+* [Examples of Redux Projects](https://redux.js.org/introduction/examples/)
 
 # React Projects 
 * [Beach Resorts](https://www.youtube.com/watch?v=ScDWrogElmo) | [Github](https://github.com/john-smilga/setup-files-react-beach-resort/blob/master/App.css)
