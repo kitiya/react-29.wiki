@@ -47,6 +47,12 @@ ReactDOM.render(<App />, document.getElementById("root"));
 ```
 $ npm install --save react-router-dom
 ```
+
+## Redux
+```
+$ npm install --save redux
+```
+
 ## axios
 ```
 $ npm install --save axios
