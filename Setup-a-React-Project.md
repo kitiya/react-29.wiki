@@ -1,11 +1,11 @@
 # Create a React App
 ```
-$ npx create-react-app react-29
+npx create-react-app react-29
 ```
 
 or using `dot` if inside a project folder
 ```
-$ npx create-react-app .
+npx create-react-app .
 ```
 
 ### File setup
@@ -45,33 +45,38 @@ ReactDOM.render(<App />, document.getElementById("root"));
 # Installing Dependencies
 ## React Router
 ```
-$ npm install --save react-router-dom
+npm install --save react-router-dom
 ```
 
 ## Redux
 A Predictable State Container for JS Apps
 
 ```
-$ npm install --save redux
+npm install --save redux
 ```
 
 ## React-Redux
 Official React bindings for Redux
 
 ```
-$ npm install --save react-redux
+npm install --save react-redux
 ```
 
+## Redux Promise Middleware
+[Redux Promise Middleware](https://www.npmjs.com/package/redux-promise-middleware) enables simple, yet robust handling of async action creators in Redux.
+```
+npm i redux-promise-middleware
+```
 ## axios
 ```
-$ npm install --save axios
+npm install --save axios
 ```
 
 ## React Reveal
 [React Reveal](https://www.react-reveal.com/docs/) is an animation framework for React. It's MIT licensed, has a tiny footprint and written specifically for React in ES6. It can be used to create various cool reveal on scroll animations in your application. If you liked this package, don't forget to star the [Github repository](https://github.com/rnosov/react-reveal).
 
 ```
-$ npm i react-reveal --save
+npm i react-reveal --save
 ```
 
 #### Code Example
@@ -89,12 +94,12 @@ You should see zooming animation that reveals text inside the tag. If you place 
 [React slick](https://react-slick.neostack.com/docs/get-started) is a carousel component built with React. It is a react port of **slick carousel**.
 
 ```
-$ npm install react-slick --save
+npm install react-slick --save
 ```
 
 #### Install slick-carousel for css and font
 ```
-$ npm install slick-carousel --save
+npm install slick-carousel --save
 ```
 
 #### Include CSS in your project
@@ -109,11 +114,8 @@ Note: Be aware slick-carousel has a peer-dependancy on jQuery which you, or your
 [React Transition Group](https://reactcommunity.org/react-transition-group/) exposes simple components useful for defining entering and exiting transitions. React Transition Group is not an animation library like React-Motion, it does not animate styles by itself. Instead, it exposes transition stages, manages classes and group elements and manipulates the DOM in useful ways, making the implementation of actual visual transitions much easier.
 
 ```
-$ npm install react-transition-group --save
+npm install react-transition-group --save
 ```
-
-
-
 
 ## To run a client in an alternate port
 Update the `package.json` file
@@ -129,7 +131,7 @@ Update the `package.json` file
 ## JSON Server
 #### Installing the JSON server
 ```
-$ npm install -g json-server
+npm install -g json-server
 ```
 
 #### To start the JSON server on an alternate port
