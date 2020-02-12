@@ -49,8 +49,17 @@ $ npm install --save react-router-dom
 ```
 
 ## Redux
+A Predictable State Container for JS Apps
+
 ```
 $ npm install --save redux
+```
+
+## React-Redux
+Official React bindings for Redux
+
+```
+$ npm install --save react-redux
 ```
 
 ## axios
