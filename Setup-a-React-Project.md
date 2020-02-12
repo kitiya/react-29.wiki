@@ -61,6 +61,11 @@ Official React bindings for Redux
 ```
 npm install --save react-redux
 ```
+## Redux-Promise
+FSA-compliant promise middleware for Redux.
+```
+npm install --save redux-promise
+```
 
 ## Redux Promise Middleware
 [Redux Promise Middleware](https://www.npmjs.com/package/redux-promise-middleware) enables simple, yet robust handling of async action creators in Redux.
