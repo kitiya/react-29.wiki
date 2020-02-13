@@ -30,6 +30,7 @@
 
 # JavaScript
 * [JavaScript 2020](https://www.youtube.com/playlist?list=PLkwxH9e_vrALlH7D0XLDn2td-uoHqHFxq)
+* [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 
 # Styles, CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
