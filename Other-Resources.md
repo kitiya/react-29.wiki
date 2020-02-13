@@ -41,6 +41,8 @@
 * [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
 * [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
 
+* [illustrated.dev UI](https://illustrated.dev/)
+
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
 
