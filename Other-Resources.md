@@ -22,6 +22,7 @@
 * [Beach Resorts](https://www.youtube.com/watch?v=ScDWrogElmo) | [Github](https://github.com/john-smilga/setup-files-react-beach-resort/blob/master/App.css)
 * [6 Fun React Project Ideas](https://daveceddia.com/react-practice-projects/)
 * [Scrimba](https://scrimba.com/g/greact)
+* [30 Days Coding Challenge](https://github.com/zero-to-mastery/coding_challenge-25/blob/master/participants.md)
 
 # Router
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
