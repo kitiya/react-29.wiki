@@ -32,6 +32,12 @@ ReactDOM.render(<App />, document.getElementById("root"));
     rel="stylesheet"
   />
 
+  <!-- BootstrapCDN: Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+  />
+
   <!-- css file -->
   <link rel="stylesheet" type="text/css" href="/css/styles.css" />
 </head>
