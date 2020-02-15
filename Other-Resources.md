@@ -33,9 +33,6 @@
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 
 # Styles, CSS
-### CSS
-* [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
-
 ### Layout
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
 * [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
@@ -56,6 +53,10 @@
 
 ### Bootstrap
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
+
+### Others
+* [10 Best Website Templates for Your Online Portfolio 2020](https://www.youtube.com/watch?v=C_TYCdq9VZo)
+
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
