@@ -51,11 +51,11 @@
 ### Sass
 * [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
 * [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
+* [Structuring your Sass Projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
+* [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
 
 ### Bootstrap
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
-
-
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
