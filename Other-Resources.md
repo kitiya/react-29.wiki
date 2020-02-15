@@ -33,17 +33,29 @@
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 
 # Styles, CSS
+### CSS
 * [CSS Reset](https://gist.github.com/DavidWells/18e73022e723037a50d6)
+
+### Layout
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
 * [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
 * [Grid: a simple visual cheatsheet](http://grid.malven.co/)
 
+### Styles & Colors
 * [UI Gradients](https://uigradients.com/)
+* [illustrated.dev UI](https://illustrated.dev/)
+
+### Responsiveness
 * [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
+
+### Sass
 * [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
+* [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
+
+### Bootstrap
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
 
-* [illustrated.dev UI](https://illustrated.dev/)
+
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
