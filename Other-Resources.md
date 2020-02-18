@@ -23,6 +23,7 @@
 * [6 Fun React Project Ideas](https://daveceddia.com/react-practice-projects/)
 * [Scrimba](https://scrimba.com/g/greact)
 * [30 Days Coding Challenge](https://github.com/zero-to-mastery/coding_challenge-25/blob/master/participants.md)
+* [Reddit: 1000+ Beginner Programming Projects](https://www.reddit.com/r/learnprogramming/comments/2a9ygh/1000_beginner_programming_projects_xpost/)
 
 # Router
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
