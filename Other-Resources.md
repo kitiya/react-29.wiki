@@ -34,6 +34,7 @@
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 
 # Images
+* [Lorem Picsum](https://picsum.photos/)
 * [Robohash: GENERATE UNIQUE IMAGES FROM ANY TEXT](https://robohash.org/)
 
 # Styles, CSS
