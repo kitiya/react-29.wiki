@@ -61,6 +61,7 @@
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
+* [Custom JSON Placeholder Site (api.myjson.com)](http://myjson.com/)
 
 # MERN
 * [Learn the MERN Stack - Full Tutorial (MongoDB, Express, React, Node.js)](https://www.youtube.com/watch?v=7CqJlxBYj-M)
