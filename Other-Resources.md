@@ -33,6 +33,9 @@
 * [JavaScript 2020](https://www.youtube.com/playlist?list=PLkwxH9e_vrALlH7D0XLDn2td-uoHqHFxq)
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 
+# Images
+* [Robohash: GENERATE UNIQUE IMAGES FROM ANY TEXT](https://robohash.org/)
+
 # Styles, CSS
 ### Layout
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
