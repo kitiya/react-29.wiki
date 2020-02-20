@@ -33,6 +33,7 @@
 # JavaScript
 * [JavaScript 2020](https://www.youtube.com/playlist?list=PLkwxH9e_vrALlH7D0XLDn2td-uoHqHFxq)
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
+* [Understanding javascript function prototype bind](https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/)
 
 # Images
 * [Lorem Picsum](https://picsum.photos/)
