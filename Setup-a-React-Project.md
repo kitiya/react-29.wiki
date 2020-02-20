@@ -53,6 +53,13 @@ ReactDOM.render(<App />, document.getElementById("root"));
 ```
 npm install --save react-router-dom
 ```
+## node-sass
+Node-sass is a library that provides binding for `Node.js` to `LibSass`, the `C` version of the popular stylesheet preprocessor, `Sass`.
+
+It allows you to natively compile `.scss` files to `.css` at incredible speed and automatically via a connect middleware.
+```
+npm install --save node-sass
+```
 
 ## Redux
 A Predictable State Container for JS Apps
