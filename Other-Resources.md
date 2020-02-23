@@ -48,6 +48,7 @@
 ### Styles & Colors
 * [UI Gradients](https://uigradients.com/)
 * [illustrated.dev UI](https://illustrated.dev/)
+* [Polygon](https://bennettfeely.com/clippy/)
 
 ### Responsiveness
 * [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
