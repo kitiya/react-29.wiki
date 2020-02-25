@@ -156,3 +156,7 @@ npm install -g json-server
 ```
 $ json-server --watch db.json --port 3004
 ```
+
+# Firebase
+* [Firebase Console](https://console.firebase.google.com/u/0/)
+* [Add Firebase to your JavaScript project](https://firebase.google.com/docs/web/setup)
