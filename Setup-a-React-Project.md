@@ -74,6 +74,14 @@ Official React bindings for Redux
 ```
 npm install --save react-redux
 ```
+
+## Redux-Logger
+**LogRocket** is a production _Redux logging tool_ that lets you replay problems as if they happened in your own browser. Instead of guessing why errors happen, or asking users for screenshots and log dumps, LogRocket lets you replay Redux actions + state, network requests, console logs, and see a video of what the user saw.
+
+```
+npm i redux-logger
+```
+
 ## Redux-Promise
 FSA-compliant promise middleware for Redux.
 ```
