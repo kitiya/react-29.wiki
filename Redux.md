@@ -65,3 +65,17 @@ The only way to change the state is to emit an `action`, an object describing wh
 
 ### 3. Changes are made with pure functions
 To specify how the state tree is transformed by `actions`, you write `pure reducers`.
+
+# API Reference
+## `createStore(reducer, [preloadedState], [enhancer])`
+Creates a Redux store that holds the complete state tree of your app. There should only be a single store in your app.
+
+### Arguments
+**`reducer` (Function)**: _A reducing function that returns the next state tree_, given the current state tree and an action to handle.
+
+**`[preloadedState]` (any)**: _The initial state._ You may optionally specify it to hydrate the state from the server in universal apps, or to restore a previously serialized user session. If you produced reducer with combineReducers, this must be a plain object with the same shape as the keys passed to it. Otherwise, you are free to pass anything that your reducer can understand.
+
+**`[enhancer]` (Function)**: _The store enhancer._ You may optionally specify it to enhance the store with third-party capabilities such as `middleware`, `time travel`, `persistence`, etc. The only store enhancer that ships with Redux is `applyMiddleware()`.
+
+### Returns
+`(Store)`: An object that holds the complete state of your app. The only way to change its state is by _dispatching actions_. You may also `subscribe` to the changes to its state to update the UI.
