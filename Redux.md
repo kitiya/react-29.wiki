@@ -85,10 +85,10 @@ Creates a Redux store that holds the complete state tree of your app. There shou
 
 **React Redux** is the official React binding for Redux. It lets your React components read data from a Redux store, and dispatch actions to the store to update data.
 
-### Provider
+## Provider
 React Redux provides `<Provider />`, which makes the Redux store available to the rest of your app:
 
-### `connect()`
+## `connect()`
 React Redux provides a `connect` function for you to connect your component to the Redux store. 
 
 `Connect` is a **higher-order component** that lets us modify our component to have access to things related to redux.
@@ -114,3 +114,19 @@ export default connect(
   mapDispatchToProps
 )(Counter)
 ```
+
+### Connect: Extracting Data with `mapStateToProps`
+As the first argument passed in to connect, `mapStateToProps` is used for selecting the part of the data from the store that the connected component needs. It’s frequently referred to as just `mapState` for short.
+
+* It is called every time the store state changes.
+* It receives the entire store state, and should return an object of data this component needs.
+
+### Connect: Dispatching Actions with `mapDispatchToProps`
+As the second argument passed in to `connect`, `mapDispatchToProps` is used for dispatching actions to the store.
+
+`dispatch` is a function of the Redux store. You call `store.dispatch` to dispatch an action. This is the only way to trigger a state change.
+
+With React Redux, your components never access the store directly - `connect` does it for you. React Redux gives you two ways to let components dispatch actions:
+
+* By default, a connected component receives `props.dispatch` and can dispatch actions itself.
+* `connect` can accept an argument called `mapDispatchToProps`, which lets you create functions that dispatch when called, and pass those functions as props to your component.
