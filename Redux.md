@@ -50,3 +50,18 @@ store.dispatch({ type: 'DECREMENT' }) // 1
 ```
 
 Instead of mutating the state directly, you specify the mutations you want to happen with plain objects called `actions`. Then you write a special function called a `reducer` to decide how every action transforms the entire application's state.
+
+
+## [Core Concepts](https://redux.js.org/introduction/core-concepts)
+
+## Three Principles
+Redux can be described in three fundamental principles:
+
+### 1. Single source of truth
+The `state` of your whole application is stored in an object tree within a single `store`.
+
+### 2. State is read-only
+The only way to change the state is to emit an `action`, an object describing what happened.
+
+### 3. Changes are made with pure functions
+To specify how the state tree is transformed by `actions`, you write `pure reducers`.
