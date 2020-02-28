@@ -89,4 +89,28 @@ Creates a Redux store that holds the complete state tree of your app. There shou
 React Redux provides `<Provider />`, which makes the Redux store available to the rest of your app:
 
 ### `connect()`
-React Redux provides a `connect` function for you to connect your component to the Redux store.
+React Redux provides a `connect` function for you to connect your component to the Redux store. 
+
+`Connect` is a **higher-order component** that lets us modify our component to have access to things related to redux.
+
+Normally, you’ll call connect in this way:
+
+``` jsx
+import { connect } from 'react-redux'
+import { increment, decrement, reset } from './actionCreators'
+
+// const Counter = ...
+
+const mapStateToProps = (state /*, ownProps*/) => {
+  return {
+    counter: state.counter
+  }
+}
+
+const mapDispatchToProps = { increment, decrement, reset }
+
+export default connect(
+  mapStateToProps,
+  mapDispatchToProps
+)(Counter)
+```
