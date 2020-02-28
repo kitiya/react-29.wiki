@@ -66,7 +66,7 @@ The only way to change the state is to emit an `action`, an object describing wh
 ### 3. Changes are made with pure functions
 To specify how the state tree is transformed by `actions`, you write `pure reducers`.
 
-# API Reference
+# [API Reference](https://redux.js.org/api/api-reference)
 ## `createStore(reducer, [preloadedState], [enhancer])`
 Creates a Redux store that holds the complete state tree of your app. There should only be a single store in your app.
 
@@ -79,3 +79,14 @@ Creates a Redux store that holds the complete state tree of your app. There shou
 
 ### Returns
 `(Store)`: An object that holds the complete state of your app. The only way to change its state is by _dispatching actions_. You may also `subscribe` to the changes to its state to update the UI.
+
+
+# [React Redux](https://react-redux.js.org/)
+
+**React Redux** is the official React binding for Redux. It lets your React components read data from a Redux store, and dispatch actions to the store to update data.
+
+### Provider
+React Redux provides `<Provider />`, which makes the Redux store available to the rest of your app:
+
+### `connect()`
+React Redux provides a `connect` function for you to connect your component to the Redux store.
