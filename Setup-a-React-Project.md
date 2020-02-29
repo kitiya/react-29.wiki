@@ -83,7 +83,7 @@ npm i redux-logger
 ```
 
 ## Redux Reselect 
-Reselect is a simple library for creating memoized, composable selector functions. Reselect selectors can be used to efficiently compute derived data from the Redux store.
+[Reselect](https://redux.js.org/recipes/computing-derived-data/) is a simple library for creating memoized, composable selector functions. Reselect selectors can be used to efficiently compute derived data from the Redux store.
 
 * Selectors can compute derived data, allowing Redux to store the minimal possible state.
 * Selectors are efficient. A selector is not recomputed unless one of its arguments changes.
