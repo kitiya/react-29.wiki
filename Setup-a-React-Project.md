@@ -93,6 +93,15 @@ npm i redux-logger
 npm install reselect --save
 ```
 
+## Redux-Persist
+
+[Redux Persist](https://github.com/rt2zz/redux-persist) takes your Redux state object and saves it to persisted storage. Then on app launch it retrieves this persisted state and saves it back to redux.
+
+``` 
+npm install --save redux-persist
+```
+
+
 ## Redux-Promise
 FSA-compliant promise middleware for Redux.
 ```
