@@ -163,6 +163,12 @@ Note: Be aware slick-carousel has a peer-dependancy on jQuery which you, or your
 npm install react-transition-group --save
 ```
 
+## React Stripe Checkout
+[Stripe's Checkout](https://www.npmjs.com/package/react-stripe-checkout) makes it almost too easy to take people's money. This should make it even easier if you're building a react application.
+```
+npm install --save react-stripe-checkout
+```
+
 ## To run a client in an alternate port
 Update the `package.json` file
 ```
