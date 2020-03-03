@@ -128,6 +128,13 @@ Utilizing tagged template literals (a recent addition to JavaScript) and the pow
 npm i --save styled-components
 ```
 
+Note
+* [Getting Sassy with styled-components](https://medium.com/styled-components/getting-sassy-with-sass-styled-theme-9a375cfb78e8)
+
+**Sass + Styled**
+
+There’s no doubt that migrating an app to use `styled-components` is a big undertaking. But with its support for `themes` and great tools like [`sass-extract`](https://github.com/jgranstrom/sass-extract) and [`sass-extract-js`](https://github.com/adamgruber/sass-extract-js) we don’t need to transition all at once. We can start small and add new Styled components as we go that will live alongside our CSS components. All without fear of visual inconsistencies creeping in.
+
 # Installing Animation-Related Dependencies
 ## React Reveal
 [React Reveal](https://www.react-reveal.com/docs/) is an animation framework for React. It's MIT licensed, has a tiny footprint and written specifically for React in ES6. It can be used to create various cool reveal on scroll animations in your application. If you liked this package, don't forget to star the [Github repository](https://github.com/rnosov/react-reveal).
