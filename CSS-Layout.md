@@ -1,3 +1,29 @@
+# CSS Selectors
+Cascading Style Sheets at the most basic level it indicates that the order of CSS rules matter. 
+
+* `.class`
+* `#id`
+* `*`
+* `element`
+* `element, element`
+* `element element`
+* `element > element`
+* `element + element`
+* `:hover`
+* `:last-child`
+* `:first-child`
+* `!important` (not recommended)
+
+
+What seletors win out in the cascade depends on:
+* Specificity
+* Importance
+* Source Order
+
+#### Resources
+* [CSS Specificity Calculator](https://specificity.keegan.st/)
+* [CSS Selector Exercise](https://flukeout.github.io/)
+
 # The box model properties
 The CSS box model is essentially a box that wraps around every HTML element. It consists of: margins, borders, padding, and the actual content. The image below illustrates the box model:
 
@@ -53,5 +79,7 @@ Elements are then positioned using the following properties:
 * `right`
 
 However, these properties will not work unless the `position` property is set first. The `position` property can be used (depending on the position value) to arrange elements relative to its current position, its containing element, or the browser viewport.
+
+
 
 # Grid Layout
