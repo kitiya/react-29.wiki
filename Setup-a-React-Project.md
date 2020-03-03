@@ -48,11 +48,17 @@ ReactDOM.render(<App />, document.getElementById("root"));
 </body>
 ```
 
-# Installing Dependencies
+# Installing Core Dependencies
 ## React Router
 ```
 npm install --save react-router-dom
 ```
+
+## axios
+```
+npm install --save axios
+```
+
 ## node-sass
 Node-sass is a library that provides binding for `Node.js` to `LibSass`, the `C` version of the popular stylesheet preprocessor, `Sass`.
 
@@ -61,6 +67,7 @@ It allows you to natively compile `.scss` files to `.css` at incredible speed an
 npm install --save node-sass
 ```
 
+# Installing Redux and Related Dependencies
 ## Redux
 A Predictable State Container for JS Apps
 
@@ -101,7 +108,6 @@ npm install reselect --save
 npm install --save redux-persist
 ```
 
-
 ## Redux-Promise
 FSA-compliant promise middleware for Redux.
 ```
@@ -113,11 +119,16 @@ npm install --save redux-promise
 ```
 npm i redux-promise-middleware
 ```
-## axios
+
+# Installing CSS-Related Dependencies
+## styled-components
+Utilizing tagged template literals (a recent addition to JavaScript) and the power of CSS, [styled-components](https://styled-components.com/docs) allows you to write actual CSS code to style your components. It also removes the mapping between components and styles – using components as a low-level styling construct could not be easier!
+
 ```
-npm install --save axios
+npm i --save styled-components
 ```
 
+# Installing Animation-Related Dependencies
 ## React Reveal
 [React Reveal](https://www.react-reveal.com/docs/) is an animation framework for React. It's MIT licensed, has a tiny footprint and written specifically for React in ES6. It can be used to create various cool reveal on scroll animations in your application. If you liked this package, don't forget to star the [Github repository](https://github.com/rnosov/react-reveal).
 
@@ -162,14 +173,14 @@ Note: Be aware slick-carousel has a peer-dependancy on jQuery which you, or your
 ```
 npm install react-transition-group --save
 ```
-
+# Installing Other Dependencies
 ## React Stripe Checkout
 [Stripe's Checkout](https://www.npmjs.com/package/react-stripe-checkout) makes it almost too easy to take people's money. This should make it even easier if you're building a react application.
 ```
 npm install --save react-stripe-checkout
 ```
 
-## To run a client in an alternate port
+# To run a client in an alternate port
 Update the `package.json` file
 ```
   "scripts": {
