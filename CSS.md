@@ -98,6 +98,16 @@ What selectors win out in the cascade depends on:
 
 
 ## Grid Layout
+```css
+.container {
+display: grid;
+grid-template-columns: repeat(4, 1fr); /* general usage */
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* more responsive approach */
+grid-template-rows: 1fr;
+grid-gap: 10px;
+}
+```
+
 * [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
 * [Grid: a simple visual cheatsheet](http://grid.malven.co/)
 
