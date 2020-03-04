@@ -112,7 +112,13 @@ What selectors win out in the cascade depends on:
 
 
 
-# Animation
+# CSS Transitions and Transformations
+* [Thoughtbot: Transition and transforms](https://thoughtbot.com/blog/transitions-and-transforms)
+
+
+
+# CSS Animations
+* [Thoughtbot: Animation for beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 * [Animate.css](https://daneden.github.io/animate.css/)
 
 
