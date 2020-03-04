@@ -117,15 +117,17 @@ What selectors win out in the cascade depends on:
 
 
 
-# Template
+# Themes and Templates
 * [Mashup Templates](http://www.mashup-template.com/)
+* [Cruip: Landing page templates for startups](https://cruip.com/)
+* [Creative Tim](https://www.creative-tim.com/)
+* [mdbootstrap](https://mdbootstrap.com/freebies/)
 
 
 
 # Bootstrap
-## Bootstrap Themes and Templates
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
-* [Creative Tim](https://www.creative-tim.com/)
+
 
 
 
