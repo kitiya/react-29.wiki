@@ -80,6 +80,9 @@ Elements are then positioned using the following properties:
 
 However, these properties will not work unless the `position` property is set first. The `position` property can be used (depending on the position value) to arrange elements relative to its current position, its containing element, or the browser viewport.
 
+# Flexbox
+[Flexbox Cheatsheet](https://darekkay.com/dev/flexbox-cheatsheet.html)
+[FlexboxFroggy Exercise](http://flexboxfroggy.com/)
 
 
 # Grid Layout
