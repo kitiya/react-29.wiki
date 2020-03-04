@@ -89,3 +89,12 @@ However, these properties will not work unless the `position` property is set fi
 
 # Responsive CSS
 * [Freecodecamp: Responsive Web Design Exercises](https://www.freecodecamp.org/learn/responsive-web-design/basic-css/)
+
+# Animation
+* [Animate.css](https://daneden.github.io/animate.css/)
+
+# Template
+* [Mashup Templates](http://www.mashup-template.com/)
+
+# Exercises
+* [Codepip: Learn to code by playing games](https://codepip.com/)
