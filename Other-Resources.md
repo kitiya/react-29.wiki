@@ -35,40 +35,6 @@
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 * [Understanding javascript function prototype bind](https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/)
 
-# Images
-* [Lorem Picsum](https://picsum.photos/)
-* [Robohash: GENERATE UNIQUE IMAGES FROM ANY TEXT](https://robohash.org/)
-
-# Styles, CSS
-### Layout
-* [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
-* [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
-* [Grid: a simple visual cheatsheet](http://grid.malven.co/)
-
-### Styles & Colors
-* [UI Gradients](https://uigradients.com/)
-* [illustrated.dev UI](https://illustrated.dev/)
-* [Polygon](https://bennettfeely.com/clippy/)
-
-### Responsiveness
-* [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
-
-### Sass
-* [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
-* [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
-* [Structuring your Sass Projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
-* [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
-
-### Bootstrap
-* [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
-
-
-### Bootstrap Themes and Templates
-* [Creative Tim](https://www.creative-tim.com/)
-
-### Others
-* [10 Best Website Templates for Your Online Portfolio 2020](https://www.youtube.com/watch?v=C_TYCdq9VZo)
-
 
 # Server
 * [JSON Server](https://github.com/typicode/json-server)
