@@ -38,9 +38,9 @@ The `position` property specifies the type of positioning method used for an ele
 There are five different position values:
 * `static` - this is the default value, all elements are in order as they appear in the document.
 * `relative` - the element is positioned relative to its normal position.
-* `fixed` - the element is positioned related to the browser window.
+* `fixed` - the element is positioned related to the browser window. It always stays in the same place even if the page is scrolled.
 * `absolute` - the element is positioned absolutely to its first positioned parent.
-* `sticky` - the element is positioned based on the user's scroll position.
+* `sticky` - the element is positioned based on the user's scroll position. It basically acts like `position: relative` until an element is scrolled beyond a specific offset, in which case it turns into `position: fixed`, causing the element to "stick" to its position instead of being scrolled out of view. 
 
 Elements are then positioned using the following properties:
 * `top`, `bottom`, `left`, `right`
