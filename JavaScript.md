@@ -17,4 +17,5 @@ const initialValue = 0;
 const total = nums.reduce((accumulator, num) => {return accumulator + num;}, initialValue); // 55
 ```
 
+### Other Resources
 * [Array Explorer](https://sdras.github.io/array-explorer/)
