@@ -1,4 +1,9 @@
-## Array
+# [Scope]()
+//TODO
+
+
+
+# [Array]()
 
 ### `map()` 
 ``` js
@@ -19,3 +24,29 @@ const total = nums.reduce((accumulator, num) => {return accumulator + num;}, ini
 
 ### Other Resources
 * [Array Explorer](https://sdras.github.io/array-explorer/)
+
+
+# [Functions]()
+//TODO
+
+# [Objects]()
+// TODO
+* [JavaScript Object Explorer](https://sdras.github.io/object-explorer/)
+
+## Pass by value vs pass by reference
+// TODO
+
+## JavaScript Flasy
+There are [7 falsy]((https://developer.mozilla.org/en-US/docs/Glossary/Falsy)) values in JavaScript.
+* **`false`**:
+* **`0`**: the number zero
+* **`0n`**: BigInt
+* **`""`**, **`''`**, **````**: an empty string
+* **`null`**: the absence of any value
+* **`undefined`**: undefined - the primitive value
+* **`NaN`**: not a number
+
+
+## Type Coercion
+* [JavaScript Equality Table](https://dorey.github.io/JavaScript-Equality-Table/)
+* [Sameness Comparisons](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness)
