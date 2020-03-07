@@ -14,3 +14,4 @@
 [VS Code Hot Keys](https://github.com/kitiya/react-29/wiki/VS-Code-Shortcuts-for-Mac)<br>
 
 ### [Other resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
+[Terminal](https://github.com/kitiya/react-29/wiki/Terminal)
