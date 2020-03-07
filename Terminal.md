@@ -26,6 +26,20 @@
 |`[command] -h`         |Get help about a command|
 |`man [command]`        |Show the help manual of the command|
 
-Commands
+## ZTM
 * `ls`
 * `pwd`
+* `cd`
+* `cd..`
+* `clear`
+* `cd /`
+* `cd ~`
+* `cd <folder/folder/folder>`
+* `mkdir <folder>`
+* `open <folder>`
+* `touch index.html`
+* `open index.html`
+* `open -a "Sublime Text" index.html`
+
+* `rm <file>`
+* `rm -r <folder>`
