@@ -8,6 +8,7 @@
 [JSX syntax](https://github.com/kitiya/react-29/wiki/JSX-Syntax)
 
 ### Web
+[Web Dev](https://github.com/kitiya/react-29/wiki/Web-Development)<br>
 [JavaScript](https://github.com/kitiya/react-29/wiki/JavaScript)<br>
 [CSS](https://github.com/kitiya/react-29/wiki/CSS)<br>
 [Git](https://github.com/kitiya/react-29/wiki/Git)<br>
