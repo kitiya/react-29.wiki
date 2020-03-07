@@ -49,4 +49,5 @@
 
 
 # ZTM
-* [ZTM: Web Dev Resource](https://zero-to-mastery.github.io/resources/)
+* [Andrei: Web Dev Resource](https://zerotomastery.io/resources/)
+* [Students: Web Dev Resource](https://zero-to-mastery.github.io/resources/)
