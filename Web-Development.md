@@ -65,3 +65,54 @@ promise.then(
 * The first argument of `.then` is a function that runs when the promise is _resolved_, and receives the result.
 * The second argument of `.then` is a function that runs when the promise is _rejected_, and receives the error.
 
+# Async Await
+
+#### Simple example
+``` js
+// using promise
+fetch("https://jsonplaceholder.typicode.com/users")
+.then(response => response.json())
+.then(console.log);
+
+// using async/await
+async function fetchData() {
+  const response = await fetch("https://jsonplaceholder.typicode.com/users");
+  const data = await response.json();
+  console.log(data);
+}
+
+fetchData();
+```
+
+#### Replacing `Promise.all()`
+```js
+urls = [
+  "https://jsonplaceholder.typicode.com/posts",
+  "https://jsonplaceholder.typicode.com/users",
+  "https://jsonplaceholder.typicode.com/photos"
+]
+
+// using promise
+Promise.all(urls.map(
+  url => fetch(url)
+    .then( response=>response.json())
+    .then( array => {
+      console.log("posts", array[0]);
+      console.log("users", array[1]);
+      console.log("photos", array[2]);
+    }
+)));
+
+// using async/await
+const getData = async function() {
+  const [users, posts, albums] = await Promise.all(urls.map(url=>
+    fetch(url).then(response=>response.json())
+  ))
+  
+  console.log(users, users);
+  console.log(posts, posts);
+  console.log(albums, albums);
+}
+getData();
+
+```
