@@ -84,7 +84,7 @@ async function fetchData() {
 fetchData();
 ```
 
-#### Replacing `Promise.all()`
+#### Multiple URL Requests
 ```js
 urls = [
   "https://jsonplaceholder.typicode.com/posts",
@@ -117,5 +117,15 @@ const getData = async function() {
   console.log(albums, albums);
 }
 getData();
+```
 
+#### using `for...of...`
+```js
+const getData3 = async function() {
+  const arrayOfPromises = urls.map(url => fetch(url));
+  for await (let request of arrayOfPromises) {
+    const data = await request.json();
+    console.log(data);
+  }
+}
 ```
