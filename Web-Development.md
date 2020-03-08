@@ -105,16 +105,16 @@ Promise.all(urls.map(
 
 // using async/await
 const getData = async function() {
-  const [users, posts, albums] = await Promise.all(
+  const [posts, users, photos] = await Promise.all(
     urls.map(async function(url) {
       const response = await fetch(url);
       return response.json();
     })
   );
-  
+
+  console.log(posts, posts);  
   console.log(users, users);
-  console.log(posts, posts);
-  console.log(albums, albums);
+  console.log(photos, photos);
 }
 getData();
 ```
