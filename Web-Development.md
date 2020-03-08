@@ -41,30 +41,6 @@ let promise = new Promise((resolve, reject) => {
 }
 ```
 
-The function passed to `new Promise` is called the **executor**. When `new Promise` is created, the executor runs automatically. It contains the producing code which should eventually produce the result.
- 
-When the executor obtains the result, be it soon or late, doesn’t matter, it should call one of these callbacks:
-* `resolve(value)` — if the job finished successfully, with result `value`.
-* `reject(error)` — if an error occurred, `error` is the error object.
-
-The `promise` object returned by the `new Promise` constructor has these internal properties:
-* `state` — initially `"pending"`, then changes to either `"fulfilled"` when resolve is called or `"rejected" `when reject is called.
-* `result` — initially `undefined`, then changes to `value` when `resolve(value)` called or `error` when `reject(error)` is called.
-
-### Consumers: then, catch, finally
-A `Promise` object serves as a link between the executor and the consuming functions, which will receive the `result` or `error`. Consuming functions can be registered (subscribed) using methods `.then`, `.catch` and `.finally`.
-
-#### `.then`
-``` js
-promise.then(
-  function(result) { /* handle a successful result */ },
-  function(error) { /* handle an error */ }
-);
-```
-
-* The first argument of `.then` is a function that runs when the promise is _resolved_, and receives the result.
-* The second argument of `.then` is a function that runs when the promise is _rejected_, and receives the error.
-
 # Async Await
 
 #### Simple example
@@ -84,49 +60,4 @@ async function fetchData() {
 fetchData();
 ```
 
-#### Multiple URL Requests
-```js
-urls = [
-  "https://jsonplaceholder.typicode.com/posts",
-  "https://jsonplaceholder.typicode.com/users",
-  "https://jsonplaceholder.typicode.com/photos"
-]
-
-// using promise
-Promise.all(urls.map(
-  url => fetch(url)
-    .then( response=>response.json())
-    .then( array => {
-      console.log("posts", array[0]);
-      console.log("users", array[1]);
-      console.log("photos", array[2]);
-    }
-)));
-
-// using async/await
-const getData = async function() {
-  const [posts, users, photos] = await Promise.all(
-    urls.map(async function(url) {
-      const response = await fetch(url);
-      return response.json();
-    })
-  );
-
-  console.log(posts, posts);  
-  console.log(users, users);
-  console.log(photos, photos);
-}
-getData();
-```
-
-#### using `for...of...`
-```js
-const getData3 = async function() {
-  const arrayOfPromises = urls.map(url => fetch(url));
-  for await (let request of arrayOfPromises) {
-    const data = await request.json();
-    console.log(data);
-  }
-}
-```
 * [Lists and examples for new Javascript features](https://github.com/daumann/ECMAScript-new-features-list#lists-and-examples-for-new-javascript-features)
