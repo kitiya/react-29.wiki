@@ -20,8 +20,8 @@
 
 ``` jsx
 componentDidMount() {
-    fetch(url)
-      .then(response => response.json())
+    fetch(url) //return a promise (response)
+      .then(response => response.json()) //return a promise (users)
       .then(users => { this.setState({myUsers: users}) });
 }
 ```
