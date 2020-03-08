@@ -17,3 +17,11 @@
 * `JSON.stringnify(jsonObject)`
 
 # AJAX
+
+``` jsx
+componentDidMount() {
+    fetch(url)
+      .then(response => response.json())
+      .then(users => { this.setState({myUsers: users}) });
+}
+```
