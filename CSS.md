@@ -50,6 +50,9 @@ However, these properties will not work unless the `position` property is set fi
 
 
 # Styles & Colors
+## Color Palette Generator
+* [coolors](https://coolors.co/browser/latest/1)
+
 ## Other Resources
 * [UI Gradients](https://uigradients.com/)
 * [illustrated.dev UI](https://illustrated.dev/)
