@@ -57,7 +57,7 @@ However, these properties will not work unless the `position` property is set fi
 * [UI Gradients](https://uigradients.com/)
 * [illustrated.dev UI](https://illustrated.dev/)
 * [Polygon](https://bennettfeely.com/clippy/)
-
+* [CSS Patterns](https://leaverou.github.io/css3patterns/)
 
 
 # Images
