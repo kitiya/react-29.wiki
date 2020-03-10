@@ -137,6 +137,7 @@ grid-gap: 10px;
 * [Thoughtbot: Animation for beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 * [Animate.css](https://daneden.github.io/animate.css/)
 * [React Particles](https://www.npmjs.com/package/react-particles-js)
+* [Animation Tools](https://www.producthunt.com/alternatives/particles-js)
 
 
 
