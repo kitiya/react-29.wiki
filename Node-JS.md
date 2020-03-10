@@ -1,4 +1,4 @@
-# Overview
+# [Overview]()
 ```
 npm init -y
 ```
@@ -14,4 +14,11 @@ npm install nodemon --save
 npm install express
 ```
 
-### Express Middleware
+## Express Middleware
+### `body-parser`
+[`body-parser`](https://github.com/expressjs/body-parser#readme) is `Node.js` body parsing **middleware**.
+
+Parse incoming request bodies in a middleware before your handlers, available under the `req.body` property.
+```
+npm install body-parser
+```
