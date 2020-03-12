@@ -65,7 +65,7 @@ dropdb <database_name> && createdb <database_name>
 
 ## DDL (Data Definition Language) commands
 
-#### Create a table
+### Create a table
 ```mysql
 CREATE TABLE table_name (
    column_name TYPE column_constraint,
@@ -73,7 +73,21 @@ CREATE TABLE table_name (
 ) INHERITS existing_table_name;
 ```
 
+
 ## DML (Data Manipulation Language) Commands
+
+
+
+# Common Data Types
+* `smallint`
+* `int`
+* `bigint`
+* `boolean`
+* `date`
+* `money`
+* `numeric`
+* `text`
+
 
 #### Resources
 * [PostgreSQL: SQL Commands](https://www.postgresql.org/docs/9.1/sql-commands.html)
