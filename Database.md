@@ -63,6 +63,17 @@ dropdb <database_name>
 dropdb <database_name> && createdb <database_name>
 ```
 
+## Useful commands
+
+|command | desc |
+|---|---|
+|`\l`| list available database |
+|`\`|  |
+|`\`|  |
+|`\`|  |
+
+
+
 ## DDL (Data Definition Language) commands
 
 ### Create a table
