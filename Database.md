@@ -53,71 +53,29 @@ Note: We can connect to the `<database_name>` using `PSequel`. By default, it ru
 
 ## DDL (Data Definition Language) commands
 
-### Create a table
-```mysql
-CREATE TABLE table_name (
-   column_name TYPE column_constraint,
-   table_constraint table_constraint
-) INHERITS existing_table_name;
+|Desc | Code |
+|-----|------|
+| Create table | `CREATE TABLE users (name VARCHAR(50), age SMALLINT, birthday DATE)` |
+| Drop table | `DROP TABLE users;` |
+| [Modify table](https://www.postgresql.org/docs/12/ddl-alter.html) | `ALTER TABLE products ADD COLUMN description text;` |
+| Add column | `ALTER TABLE users ADD COLUMN score smallint;` |
 
--- example
-
-CREATE TABLE account(
-   user_id serial PRIMARY KEY,
-   username VARCHAR (50) UNIQUE NOT NULL,
-   password VARCHAR (50) NOT NULL,
-   email VARCHAR (355) UNIQUE NOT NULL,
-   created_on TIMESTAMP NOT NULL,
-   last_login TIMESTAMP
-);
-```
-
-### Drop a table
-```sql
-DROP TABLE users;
-```
-
-### [Modifying Tables](https://www.postgresql.org/docs/12/ddl-alter.html)
-#### Adding a column
-
-```sql
-ALTER TABLE products ADD COLUMN description text;
-
---- example
-ALTER TABLE users ADD COLUMN score smallint;
-```
 
 ## [DML (Data Manipulation Language) Commands](https://www.postgresql.org/docs/12/dml.html)
-### Inserting Data
-``` sql
-INSERT INTO users (name, age, birthday) VALUES ('Andrei', 31, '1970-01-25');
-```
+|Desc | Code |
+|-----|------|
+| Insert data | `INSERT INTO users (name, age, birthday) VALUES ('Andrei', 31, '1970-01-25');` |
+| View data   | `SELECT * FROM users;` |
+| Update data | `UPDATE users SET age = 10 WHERE name = 'Andrei';` |
+| Delete data | `DELETE FROM users WHERE name = 'John';` |
 
-### Viewing data
-``` sql
-SELECT * FROM users;
-```
-
-### Updating data
-```sql
-UPDATE products SET price = 10 WHERE price = 5;
-```
-
-### Deleting data
-``` sql
-DELETE FROM users WHERE name = 'John';
-```
 
 ## Queries
-### [The `where` clause](https://www.postgresql.org/docs/12/queries-table-expressions.html#QUERIES-WHERE)
-```sql
-SELECT * FROM users WHERE name LIKE 'R%'; -- name starts with 'R'
-```
+|Desc | Code |
+|-----|------|
+| [The `where` clause](https://www.postgresql.org/docs/12/queries-table-expressions.html#QUERIES-WHERE) | `SELECT * FROM users WHERE name LIKE 'A%'; -- name starts with 'A'`|
+| Sort | `SELECT * FROM users ORDER BY score DESC;`|
 
-### Sort
-```sql
-SELECT * FROM users ORDER BY score DESC;
-```
 
 ## [Functions](https://www.postgresql.org/docs/12/functions.html)
 ### [Mathematical Functions and Operators](https://www.postgresql.org/docs/12/functions-math.html)
