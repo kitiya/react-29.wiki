@@ -59,14 +59,41 @@ CREATE TABLE table_name (
    column_name TYPE column_constraint,
    table_constraint table_constraint
 ) INHERITS existing_table_name;
+
+-- example
+
+CREATE TABLE account(
+   user_id serial PRIMARY KEY,
+   username VARCHAR (50) UNIQUE NOT NULL,
+   password VARCHAR (50) NOT NULL,
+   email VARCHAR (355) UNIQUE NOT NULL,
+   created_on TIMESTAMP NOT NULL,
+   last_login TIMESTAMP
+);
 ```
 
+### [Modifying Tables](https://www.postgresql.org/docs/12/ddl-alter.html)
+#### Adding a column
 
-## DML (Data Manipulation Language) Commands
+```sql
+ALTER TABLE products ADD COLUMN description text;
 
+--- example
+ALTER TABLE users score smallint;
+```
 
+## [DML (Data Manipulation Language) Commands](https://www.postgresql.org/docs/12/dml.html)
+### Inserting Data
+``` sql
+INSERT INTO users (name, age, birthday) VALUES ('Andrei', 31, '1970-01-25');
+```
 
-# Common Data Types
+### Viewing data
+``` sql
+SELECT * FROM users;
+```
+
+# [Data Types](https://www.postgresql.org/docs/12/datatype.html)
 * `smallint`
 * `int`
 * `bigint`
