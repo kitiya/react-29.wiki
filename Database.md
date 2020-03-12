@@ -66,11 +66,15 @@ dropdb <database_name> && createdb <database_name>
 ## Useful commands
 
 |command | desc |
-|---|---|
-|`\l`| list available database |
-|`\`|  |
-|`\`|  |
-|`\`|  |
+|------|---|
+|`\l`  | list available database |
+|`\dt` | list available tables |
+|`\dn` | list available schemas of the currently connected database  |
+|`\du` | list users and their roles |
+|`\g`  | executes the previous command again |
+|`\s`  | display command history |
+|`\?`  | get help on `psql` commands ex. `\h ALTER TABLE` |
+|`\q`  | quit `psql |
 
 
 
