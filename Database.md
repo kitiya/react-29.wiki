@@ -20,10 +20,26 @@ $ brew install postgresql
 
 
 # [PostgreSQL Commands](https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546)
+### Start `PostgreSQL` Service
+```
+brew services start postgresql
+```
+
+### Stop `PostgreSQL` Service
+```
+brew services stop postgresql
+```
 
 ### Create database
 ```
 createdb <database_name>
+```
+We can connect to the <database_name> using PSequel. By default it runs on localhost port:5432.
+
+
+### Connect to the database
+```
+psql <dtabase_name>
 ```
 
 ### List databases
