@@ -20,6 +20,7 @@ $ brew install postgresql
 
 
 # [PostgreSQL Commands](https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546)
+## Database Commands
 ### Start `PostgreSQL` Service
 ```
 brew services start postgresql
@@ -62,6 +63,9 @@ dropdb <database_name>
 dropdb <database_name> && createdb <database_name>
 ```
 
+## DDL (Data Definition Language) commands
+
+## DML (Data Manipulation Language) Commands
 
 #### Resources
 * [PostgreSQL: SQL Commands](https://www.postgresql.org/docs/9.1/sql-commands.html)
