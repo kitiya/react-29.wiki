@@ -48,4 +48,5 @@ dropdb <database_name> && createdb <database_name>
 
 
 #### Resources
-[PostgreSQL commands](https://www.postgresqltutorial.com/psql-commands/)
+* [PostgreSQL: SQL Commands](https://www.postgresql.org/docs/9.1/sql-commands.html)
+* [Github: PostgreSQL commands](https://www.postgresqltutorial.com/psql-commands/)
