@@ -1,0 +1,47 @@
+# [PostgreSQL](https://www.postgresql.org/)
+## Installing PSequel 
+[PSequel](http://www.psequel.com/), a PostgreSQL GUI tool,  provides a clean and simple interface for you to perform common PostgreSQL tasks quickly.
+
+# [Installing Postgres via Brew](https://gist.github.com/ibraheem4/ce5ccd3e4d7a65589ce84f2a3b7c23a3)
+### Pre-Reqs
+```
+$ brew doctor
+$ brew update
+```
+
+### Installing
+```
+$ brew install postgresql
+```
+
+
+# [PostgreSQL Commands](https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546)
+
+### Create database
+```
+createdb <database_name>
+```
+
+### List databases
+```
+psql -U postgres -l
+```
+
+### Show tables in database
+```
+psql -U postgres -d <database_name>
+```
+
+### Drop database
+```
+dropdb <database_name>
+```
+
+### Restart database
+```
+dropdb <database_name> && createdb <database_name>
+```
+
+
+#### Resources
+[PostgreSQL commands](https://www.postgresqltutorial.com/psql-commands/)
