@@ -26,6 +26,16 @@ npm install body-parser
 
 
 # Other Dependencies
+
+## `CORS`
+[CORS](https://www.npmjs.com/package/cors) is a node.js package for providing a Connect/Express middleware that can be used to enable CORS with various options.
+
+```
+npm i cors
+```
+
+
+
 ### `bcrypt-nodejs` (Deprecated)
 ```
 npm i bcrypt-nodejs
