@@ -72,6 +72,11 @@ CREATE TABLE account(
 );
 ```
 
+### Drop a table
+```sql
+DROP TABLE users;
+```
+
 ### [Modifying Tables](https://www.postgresql.org/docs/12/ddl-alter.html)
 #### Adding a column
 
@@ -96,6 +101,11 @@ SELECT * FROM users;
 ### Updating data
 ```sql
 UPDATE products SET price = 10 WHERE price = 5;
+```
+
+### Deleting data
+``` sql
+DELETE FROM users WHERE name = 'John';
 ```
 
 ## Queries
