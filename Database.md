@@ -21,47 +21,20 @@ $ brew install postgresql
 
 # [PostgreSQL Commands](https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546)
 ## Database Commands
-#### Start `PostgreSQL` Service
-```
-brew services start postgresql
-```
+|command | desc |
+|------|---|
+| `brew services start postgresql`       | start PostgreSQL Service |
+| `brew services stop postgresql`        | stop PostgreSQL Service |
+| `createdb <database_name>`             | create database |
+| `psql <dtabase_name>`                  | connect to the database / enter into the database |
+| `psql -U postgres -l`                  | list databases |
+| `psql -U postgres -d <database_name>`  | show tables in database |
+| `dropdb <database_name>`               | drop database |
+| `dropdb <database_name> && createdb <database_name>`  | restart database |
 
-#### Stop `PostgreSQL` Service
-```
-brew services stop postgresql
-```
-
-#### Create database
-```
-createdb <database_name>
-```
-We can connect to the <database_name> using PSequel. By default it runs on localhost port:5432.
+Note: We can connect to the `<database_name>` using `PSequel`. By default, it runs on localhost port:5432.
 
 
-#### Connect to the database / Enter into the database
-```
-psql <dtabase_name>
-```
-
-#### List databases
-```
-psql -U postgres -l
-```
-
-#### Show tables in database
-```
-psql -U postgres -d <database_name>
-```
-
-#### Drop database
-```
-dropdb <database_name>
-```
-
-#### Restart database
-```
-dropdb <database_name> && createdb <database_name>
-```
 
 ## Useful commands
 
