@@ -1,4 +1,8 @@
 # [PostgreSQL](https://www.postgresql.org/)
+`PostgreSQL` is a powerful, open source object-relational database system with over 30 years of active development that has earned it a strong reputation for reliability, feature robustness, and performance.
+
+
+
 ## Installing PSequel 
 [PSequel](http://www.psequel.com/), a PostgreSQL GUI tool,  provides a clean and simple interface for you to perform common PostgreSQL tasks quickly.
 
