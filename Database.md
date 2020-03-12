@@ -79,7 +79,7 @@ CREATE TABLE account(
 ALTER TABLE products ADD COLUMN description text;
 
 --- example
-ALTER TABLE users score smallint;
+ALTER TABLE users ADD COLUMN score smallint;
 ```
 
 ## [DML (Data Manipulation Language) Commands](https://www.postgresql.org/docs/12/dml.html)
@@ -92,6 +92,32 @@ INSERT INTO users (name, age, birthday) VALUES ('Andrei', 31, '1970-01-25');
 ``` sql
 SELECT * FROM users;
 ```
+
+### Updating data
+```sql
+UPDATE products SET price = 10 WHERE price = 5;
+```
+
+## Queries
+### [The `where` clause](https://www.postgresql.org/docs/12/queries-table-expressions.html#QUERIES-WHERE)
+```sql
+SELECT * FROM users WHERE name LIKE 'R%'; -- name starts with 'R'
+```
+
+### Sort
+```sql
+SELECT * FROM users ORDER BY score DESC;
+```
+
+## [Functions](https://www.postgresql.org/docs/12/functions.html)
+### [Mathematical Functions and Operators](https://www.postgresql.org/docs/12/functions-math.html)
+``` sql
+SELECT AVG(score) FROM users;
+SELECT SUM(age) FROM users;
+SELECT COUNT(age) FROM users;
+```
+
+
 
 # [Data Types](https://www.postgresql.org/docs/12/datatype.html)
 * `smallint`
