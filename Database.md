@@ -104,3 +104,34 @@ SELECT COUNT(age) FROM users;
 #### Resources
 * [PostgreSQL: SQL Commands](https://www.postgresql.org/docs/9.1/sql-commands.html)
 * [Github: PostgreSQL commands](https://www.postgresqltutorial.com/psql-commands/)
+
+
+# Face Detection App
+```
+$ createdb 'face-detection';
+$ psql 'face-detection';
+```
+
+* connect to the 'face-detection' database in the `PSequel` tool.
+  * Host: localhost
+  * Port: 5432
+  * Database: face-detection
+
+
+#### Create users and login tables
+``` sql
+CREATE TABLE users (
+    id SERIAL PRIMARY KEY,
+    name VARCHAR(100),
+    email TEXT UNIQUE NOT NULL,
+    entries BIGINT DEFAULT 0,
+    joined TIMESTAMP NOT NULL
+);
+
+CREATE TABLE login (
+    id SERIAL PRIMARY KEY,
+    hash  VARCHAR(100) NOT NULL,
+    email TEXT UNIQUE NOT NULL
+
+);
+```
