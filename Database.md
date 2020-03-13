@@ -18,13 +18,16 @@ $ brew update
 $ brew install postgresql
 ```
 
+### Start & stop PostgreSQL service
+```
+$ brew services start postgresql
+$ brew services stop postgresql
+```
 
 # [PostgreSQL Commands](https://gist.github.com/Kartones/dd3ff5ec5ea238d4c546)
 ## Database Commands
 |command | desc |
 |------|---|
-| `brew services start postgresql`       | start PostgreSQL Service |
-| `brew services stop postgresql`        | stop PostgreSQL Service |
 | `createdb <database_name>`             | create database |
 | `psql <dtabase_name>`                  | connect to the database / enter into the database |
 | `psql -U postgres -l`                  | list databases |
@@ -61,7 +64,7 @@ Note: We can connect to the `<database_name>` using `PSequel`. By default, it ru
 | Add column | `ALTER TABLE users ADD COLUMN score smallint;` |
 
 
-## [DML (Data Manipulation Language) Commands](https://www.postgresql.org/docs/12/dml.html)
+## [DML](https://www.postgresql.org/docs/12/dml.html) (Data Manipulation Language) Commands
 |Desc | Code |
 |-----|------|
 | Insert data | `INSERT INTO users (name, age, birthday) VALUES ('Andrei', 31, '1970-01-25');` |
@@ -78,7 +81,7 @@ Note: We can connect to the `<database_name>` using `PSequel`. By default, it ru
 
 
 ## [Functions](https://www.postgresql.org/docs/12/functions.html)
-### [Mathematical Functions and Operators](https://www.postgresql.org/docs/12/functions-math.html)
+### [Mathematical](https://www.postgresql.org/docs/12/functions-math.html) Functions and Operators
 ``` sql
 SELECT AVG(score) FROM users;
 SELECT SUM(age) FROM users;
