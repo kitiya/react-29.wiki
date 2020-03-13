@@ -37,6 +37,7 @@ npm i cors
 
 
 ### `bcrypt-nodejs` (Deprecated)
+[`bcrypt-nodejs`](https://www.npmjs.com/package/bcrypt-nodejs) is a library that helps you hash passwords.
 ```
 npm i bcrypt-nodejs
 ```
