@@ -118,7 +118,7 @@ $ psql 'face-detection';
   * Database: face-detection
 
 
-#### Create users and login tables
+### Create users and login tables
 ``` sql
 CREATE TABLE users (
     id SERIAL PRIMARY KEY,
@@ -134,4 +134,9 @@ CREATE TABLE login (
     email TEXT UNIQUE NOT NULL
 
 );
+```
+
+## Install [`KNEX`](http://knexjs.org/)
+```
+npm install knex
 ```
