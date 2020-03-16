@@ -26,6 +26,7 @@
 * [Reddit: 1000+ Beginner Programming Projects](https://www.reddit.com/r/learnprogramming/comments/2a9ygh/1000_beginner_programming_projects_xpost/)
 * [Best e-commerce website design](https://www.bigcommerce.com/blog/best-ecommerce-website-design/)
 * [React Hooks: Star wars api](https://github.com/academind/react-hooks-introduction/tree/custom-hooks)
+* [Harry Potter API](https://hp-api.herokuapp.com/)
 
 # Router
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
