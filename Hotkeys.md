@@ -9,8 +9,9 @@
 # VS Code
 | Hotkey | Desc |
 |---|---|
+| `Cmd + D` | Select the next instance... and the one after that |
+| `Cmd + Shift + L` | Selects all instances of the current highlighted word |
 | `shift+alt+down` | Copy Lines Down Action |
 | `shift+alt+up` | Copy Lines Up Action |
 | `alt+up` | Move Lines Up Action |
 | `alt+down` | Move Lines Down Action |
-| `Opt + Cmd + Arrow Keys` | Multiline Edit |
