@@ -20,3 +20,16 @@
 ### [Other resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
 [Terminal](https://github.com/kitiya/react-29/wiki/Terminal)<br>
 [npm](https://github.com/kitiya/react-29/wiki/NPM)
+
+### Senior Web Dev
+[SSH]()<br>
+[Performance]()<br>
+[Testing]()<br>
+[TypeScript]()<br>
+[SPA]()<br>
+[Security]()<br>
+[Docker]()<br>
+[Redis]()<br>
+[Sessions + JWT]()<br>
+[AWS]()<br>
+[CI/CD]()<br>
