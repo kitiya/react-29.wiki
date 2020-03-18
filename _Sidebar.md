@@ -7,7 +7,7 @@
 [Redux](https://github.com/kitiya/react-29/wiki/Redux)<br>
 [JSX syntax](https://github.com/kitiya/react-29/wiki/JSX-Syntax)
 
-### Web
+### Junior Web Dev
 [Web Dev](https://github.com/kitiya/react-29/wiki/Web-Development)<br>
 [CSS](https://github.com/kitiya/react-29/wiki/CSS)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[SASS](https://github.com/kitiya/react-29/wiki/SASS)<br>
@@ -20,3 +20,16 @@
 ### [Other resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
 [Terminal](https://github.com/kitiya/react-29/wiki/Terminal)<br>
 [npm](https://github.com/kitiya/react-29/wiki/NPM)
+
+### Senior Web Dev
+[SSH]()<br>
+[Performance]()<br>
+[Testing]()<br>
+[TypeScript]()<br>
+[SPA]()<br>
+[Security]()<br>
+[Docker]()<br>
+[Redis]()<br>
+[Sessions + JWT]()<br>
+[AWS]()<br>
+[CI/CD]()<br>
