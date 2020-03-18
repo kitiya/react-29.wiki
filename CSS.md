@@ -139,7 +139,7 @@ grid-gap: 10px;
 * [Animate.css](https://daneden.github.io/animate.css/)
 * [React Particles](https://www.npmjs.com/package/react-particles-js)
 * [Animation Tools](https://www.producthunt.com/alternatives/particles-js)
-
+* [20 Useful react animation libraries](https://bashooka.com/coding/20-useful-react-animation-libraries/)
 
 
 # Themes and Templates
