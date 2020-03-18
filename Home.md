@@ -22,7 +22,7 @@
 [npm](https://github.com/kitiya/react-29/wiki/NPM)
 
 ### Senior Web Dev
-[SSH]()<br>
+[SSH](https://github.com/kitiya/react-29/wiki/SSH)<br>
 [Performance]()<br>
 [Testing]()<br>
 [TypeScript]()<br>
