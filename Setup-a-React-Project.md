@@ -121,6 +121,12 @@ npm i redux-promise-middleware
 ```
 
 # Installing CSS-Related Dependencies
+## Material-UI
+Install [Material-UI](https://material-ui.com/getting-started/installation/), the world's most popular React UI framework.
+```
+npm i material-ui
+```
+
 ## styled-components
 Utilizing tagged template literals (a recent addition to JavaScript) and the power of CSS, [styled-components](https://styled-components.com/docs) allows you to write actual CSS code to style your components. It also removes the mapping between components and styles – using components as a low-level styling construct could not be easier!
 
