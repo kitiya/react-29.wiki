@@ -14,6 +14,7 @@
 
 * [ComIT React](https://github.com/nehero/comit-react)
 
+* [Popular Alternative](https://github.com/facebook/create-react-app/blob/master/README.md#popular-alternatives)
 # Redux
 * [Redux official page](https://redux.js.org/introduction/getting-started)
 * [Examples of Redux Projects](https://redux.js.org/introduction/examples/)
