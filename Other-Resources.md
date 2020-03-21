@@ -51,6 +51,8 @@
 # Jobs Search
 * [A Career Switcher’s Guide to Landing Your Dream Tech Job by David Tian](https://www.freecodecamp.org/news/career-switchers-guide-to-your-dream-tech-job/)
 
+# Portfolio
+* [Valleyease (Tree)](https://www.valleyease.me/2019/02/07/create-top-100-documentaries-site-with-react-hooks-and-material-ui/)
 # ZTM
 * [Andrei: Web Dev Resource](https://zerotomastery.io/resources/)
 * [Students: Web Dev Resource](https://zero-to-mastery.github.io/resources/)
