@@ -1,5 +1,5 @@
-# [Merge a Git branch into master]
-The best (and safest) way to merge a Git branch into master: [stackoverflow](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)
+# [Merge a Git branch into master](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)
+The best (and safest) way to merge a Git branch into master:
 ```
 git checkout master
 git pull origin master
