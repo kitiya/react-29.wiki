@@ -48,5 +48,5 @@ Finally, make sure GitHub Pages option in your GitHub project settings (in the s
 ## Gh-pages deployment problems with react-router
 * [GitHub React: Solution from Dan](https://github.com/facebook/create-react-app/issues/1765)
 * [Stack Overflow](https://stackoverflow.com/questions/46056414/getting-404-for-links-with-create-react-app-deployed-to-github-pages)
-* [Medium: Deploying a create-react-app with routing to GitHub pages](https://levelup.gitconnected.com/deploying-a-create-react-app-with-routing-to-github-pages-f386b6ce84c2)
+* [Medium: Deploying a create-react-app with routing to GitHub pages**](https://levelup.gitconnected.com/deploying-a-create-react-app-with-routing-to-github-pages-f386b6ce84c2)
 * [Stack Overflow: BrowserRouter vs HashRouter](https://stackoverflow.com/questions/51974369/hashrouter-vs-browserrouter)
