@@ -124,7 +124,7 @@ npm i redux-promise-middleware
 ## Material-UI
 Install [Material-UI](https://material-ui.com/getting-started/installation/), the world's most popular React UI framework.
 ```
-npm install @material-ui/core
+npm install @material-ui/core @material-ui/icons
 ```
 
 ## styled-components
