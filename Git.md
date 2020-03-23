@@ -42,3 +42,6 @@ npm run deploy
 Finally, make sure GitHub Pages option in your GitHub project settings (in the source section) is set to use the gh-pages branch:
 
 
+#### Step 5: Run `npm run deploy` after new changes
+
+
