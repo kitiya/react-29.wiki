@@ -17,6 +17,7 @@
 * [Popular Alternative](https://github.com/facebook/create-react-app/blob/master/README.md#popular-alternatives)
 * [Architecting your React application](https://blog.usejournal.com/architecting-your-react-application-5af9cd65a891)
 
+* [EggHead.io - A beginners guide to React](https://egghead.io/lessons/react-a-beginners-guide-to-react-introduction)
 
 
 
