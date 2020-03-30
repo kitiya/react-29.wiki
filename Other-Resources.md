@@ -49,6 +49,7 @@
 * [Exploring JS: JavaScript books for programmers](https://exploringjs.com/)
 * [Understanding javascript function prototype bind](https://www.smashingmagazine.com/2014/01/understanding-javascript-function-prototype-bind/)
 * [State of JS: JavaScript Survey](https://stateofjs.com/)
+* [30 Day Vanilla JS Coding Challenge](https://javascript30.com/)
 
 
 # Server
