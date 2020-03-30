@@ -39,6 +39,7 @@
 * [Best e-commerce website design](https://www.bigcommerce.com/blog/best-ecommerce-website-design/)
 * [React Hooks: Star wars api](https://github.com/academind/react-hooks-introduction/tree/custom-hooks)
 * [Harry Potter API](https://hp-api.herokuapp.com/)
+* [100 DAYS - 100 PROJECTS CHALLENGE](https://www.florin-pop.com/blog/2019/09/100-days-100-projects/) | [CodePen](https://codepen.io/FlorinPop17/pens/popular) | [GitHub: AppIdea](https://github.com/florinpop17/app-ideas)
 
 # Router
 * [Getting started with React Router](https://codeburst.io/getting-started-with-react-router-5c978f70df91)
