@@ -1,4 +1,5 @@
 ### [HOME](https://github.com/kitiya/react-29/wiki)<br/>
+### [Web Dev Resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
 
 ### React
 [Setup a React Project](https://github.com/kitiya/react-29/wiki/Setup-a-React-Project)<br>
@@ -18,10 +19,9 @@
 [Database](https://github.com/kitiya/react-29/wiki/Database)<br>
 [Git](https://github.com/kitiya/react-29/wiki/Git)<br>
 [Hotkeys](https://github.com/kitiya/react-29/wiki/Hotkeys)<br>
+[NPM & Terminal](https://github.com/kitiya/react-29/wiki/NPM-&-Terminal)<br>
 
-### [Other resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
-[Terminal](https://github.com/kitiya/react-29/wiki/Terminal)<br>
-[npm](https://github.com/kitiya/react-29/wiki/NPM)
+
 
 ### Senior Web Dev
 [SSH](https://github.com/kitiya/react-29/wiki/SSH)<br>
