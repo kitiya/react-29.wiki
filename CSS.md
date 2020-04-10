@@ -143,6 +143,7 @@ grid-gap: 10px;
 
 
 # Themes and Templates
+* [Visme: Color Schemes](https://visme.co/blog/website-color-schemes/)
 * [Mashup Templates](http://www.mashup-template.com/)
 * [Cruip: Landing page templates for startups](https://cruip.com/)
 * [Creative Tim](https://www.creative-tim.com/)
