@@ -1,63 +1,53 @@
-# Styles & Colors
-## Color Palette Generator
+# UI DESIGN
+
+
+### Color Schemes
 * [coolors](https://coolors.co/browser/latest/1)
-
-## Other Resources
 * [UI Gradients](https://uigradients.com/)
-* [illustrated.dev UI](https://illustrated.dev/)
-* [Polygon](https://bennettfeely.com/clippy/)
-* [CSS Patterns](https://leaverou.github.io/css3patterns/)
-
-# Themes and Templates
 * [Visme: Color Schemes](https://visme.co/blog/website-color-schemes/)
-* [Mashup Templates](http://www.mashup-template.com/)
+
+### Design Templates
 * [Cruip: Landing page templates for startups](https://cruip.com/)
+* [Mashup Templates](http://www.mashup-template.com/)
 * [Creative Tim](https://www.creative-tim.com/)
 * [mdbootstrap](https://mdbootstrap.com/freebies/)
+* [10 Best Website Templates for Your Online Portfolio 2020](https://www.youtube.com/watch?v=C_TYCdq9VZo)
 
-# Images
+### Design Tools
+* [Polygon](https://bennettfeely.com/clippy/)
+* [CSS Patterns](https://leaverou.github.io/css3patterns/)
+* [CSS Specificity Calculator](https://specificity.keegan.st/)
+
+### Images
 * [Lorem Picsum](https://picsum.photos/)
 * [unDraw: Open-source illustrations](https://undraw.co/)
 * [Robohash: GENERATE UNIQUE IMAGES FROM ANY TEXT](https://robohash.org/)
 
 
 
-#### Other Resources
-* [CSS Specificity Calculator](https://specificity.keegan.st/)
-* [CSS Selector Exercise](https://flukeout.github.io/)
+# CSS RESPONSIVE
+* [Freecodecamp: Responsive Web Design Exercises](https://www.freecodecamp.org/learn/responsive-web-design/basic-css/)
+* [Masonry: Cascading grid layout library](https://masonry.desandro.com/)
 
 
+### Media Queries
+* [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
 
-# CSS Layouts
-## Flexbox
+
+## CSS Layouts
+### Flexbox
 * [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
 * [Flexbox Cheatsheet](https://darekkay.com/dev/flexbox-cheatsheet.html)
 * [FlexboxFroggy Exercise](http://flexboxfroggy.com/)
 
 
-## Grid Layout
+### Grid Layout
 * [Grid: a simple visual cheatsheet](http://grid.malven.co/)
 * [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
 * [CssGridGarden Exercise](http://cssgridgarden.com/)
 
 
-
-# CSS Responsive
-* [Freecodecamp: Responsive Web Design Exercises](https://www.freecodecamp.org/learn/responsive-web-design/basic-css/)
-* [Masonry: Cascading grid layout library](https://masonry.desandro.com/)
-
-
-## Media Queries
-* [Media Query](https://glennmccomb.com/articles/useful-sass-scss-media-query-mixins-for-bootstrap/)
-
-
-
-# CSS Transitions and Transformations
-* [Thoughtbot: Transition and transforms](https://thoughtbot.com/blog/transitions-and-transforms)
-
-
-
-# CSS Animations
+# CSS ANIMATIONS
 * [Thoughtbot: Animation for beginners](https://thoughtbot.com/blog/css-animation-for-beginners)
 * [Animate.css](https://daneden.github.io/animate.css/)
 * [React Particles](https://www.npmjs.com/package/react-particles-js)
@@ -65,28 +55,20 @@
 * [20 Useful react animation libraries](https://bashooka.com/coding/20-useful-react-animation-libraries/)
 
 
+### CSS Transitions and Transformations
+* [Thoughtbot: Transition and transforms](https://thoughtbot.com/blog/transitions-and-transforms)
 
 
 
 
-# CSS 3rd Party Libraries
+# OTHER RESOURCES
+### Tutorial
+* [illustrated.dev UI](https://illustrated.dev/)
+
+### Exercise
+* [CSS Selector Exercise](https://flukeout.github.io/)
+* [Codepip: Learn to code by playing games](https://codepip.com/)
+
+### CSS 3RD PARTY LIBRARIES
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
 * [Tachyons: lightweight CSS library](http://tachyons.io/)
-
-
-
-# Sass
-* [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
-* [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
-* [Structuring your Sass Projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
-* [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
-
-
-
-# Other Resources
-* [10 Best Website Templates for Your Online Portfolio 2020](https://www.youtube.com/watch?v=C_TYCdq9VZo)
-
-
-
-# Exercises
-* [Codepip: Learn to code by playing games](https://codepip.com/)
