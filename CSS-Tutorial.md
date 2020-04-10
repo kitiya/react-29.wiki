@@ -1,4 +1,53 @@
-# Intro to CSS
+# CSS LAYOUTS
+### Flexbox
+* [Flexbox guide](https://flaviocopes.com/flexbox/#vertical-and-horizontal-alignment)
+* [Flexbox Cheatsheet](https://darekkay.com/dev/flexbox-cheatsheet.html)
+* [FlexboxFroggy Exercise](http://flexboxfroggy.com/)
+
+
+### Grid Layout
+* [Grid: a simple visual cheatsheet](http://grid.malven.co/)
+* [Grid Layout](https://www.lynda.com/CSS-tutorials/Welcome/622088/651299-4.html)
+* [CssGridGarden Exercise](http://cssgridgarden.com/)
+
+
+```css
+.container {
+display: grid;
+grid-template-columns: repeat(4, 1fr); /* general usage */
+grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* more responsive approach */
+grid-template-rows: 1fr;
+grid-gap: 10px;
+}
+```
+
+
+
+
+
+# CSS SELECTORS
+Cascading Style Sheets at the most basic level it indicates that the order of CSS rules matter. 
+
+* `.class`
+* `#id`
+* `*`
+* `element`
+* `element, element`
+* `element element`
+* `element > element`
+* `element + element`
+* `:hover`
+* `:last-child`
+* `:first-child`
+* `!important` (not recommended)
+
+What selectors win out in the cascade depends on:
+* Specificity
+* Importance
+* Source Order
+
+
+# CSS BASICS
 ## The box model properties
 The CSS box model is essentially a box that wraps around every HTML element. It consists of: margins, borders, padding, and the actual content. 
 
@@ -46,41 +95,3 @@ Elements are then positioned using the following properties:
 * `top`, `bottom`, `left`, `right`
 
 However, these properties will not work unless the `position` property is set first. The `position` property can be used (depending on the position value) to arrange elements relative to its current position, its containing element, or the browser viewport.
-
-# CSS Selectors
-Cascading Style Sheets at the most basic level it indicates that the order of CSS rules matter. 
-
-* `.class`
-* `#id`
-* `*`
-* `element`
-* `element, element`
-* `element element`
-* `element > element`
-* `element + element`
-* `:hover`
-* `:last-child`
-* `:first-child`
-* `!important` (not recommended)
-
-What selectors win out in the cascade depends on:
-* Specificity
-* Importance
-* Source Order
-
-# CSS Layouts
-## Flexbox
-// TODO
-
-
-## Grid Layout
-
-```css
-.container {
-display: grid;
-grid-template-columns: repeat(4, 1fr); /* general usage */
-grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* more responsive approach */
-grid-template-rows: 1fr;
-grid-gap: 10px;
-}
-```
