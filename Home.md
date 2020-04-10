@@ -1,5 +1,6 @@
+### [HOME](https://github.com/kitiya/react-29/wiki)<br/>
+
 ### React
-[Home](https://github.com/kitiya/react-29/wiki)<br/>
 [Setup a React Project](https://github.com/kitiya/react-29/wiki/Setup-a-React-Project)<br>
 [React Basics](https://github.com/kitiya/react-29/wiki/React-Basics)<br>
 [React Router](https://github.com/kitiya/react-29/wiki/React-Router)<br>
@@ -7,10 +8,11 @@
 [Redux](https://github.com/kitiya/react-29/wiki/Redux)<br>
 [JSX syntax](https://github.com/kitiya/react-29/wiki/JSX-Syntax)
 
-### Web
+### Junior Web Dev
 [Web Dev](https://github.com/kitiya/react-29/wiki/Web-Development)<br>
 [CSS](https://github.com/kitiya/react-29/wiki/CSS)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[SASS](https://github.com/kitiya/react-29/wiki/SASS)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Tutorial](https://github.com/kitiya/react-29/wiki/CSS-Tutorial)
 [JavaScript](https://github.com/kitiya/react-29/wiki/JavaScript)<br>
 &nbsp;&nbsp;&nbsp;&nbsp;[Node JS](https://github.com/kitiya/react-29/wiki/Node-JS)<br>
 [Database](https://github.com/kitiya/react-29/wiki/Database)<br>
@@ -33,3 +35,5 @@
 [Sessions + JWT]()<br>
 [AWS]()<br>
 [CI/CD]()<br>
+
+### [DSA](https://github.com/kitiya/react-29/wiki/Data-Structure-&-Algorithm)
