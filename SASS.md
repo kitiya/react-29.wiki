@@ -1,4 +1,10 @@
-# Mixins
+# SASS TUTORIALS
+* [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
+* [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
+* [Structuring your Sass Projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
+* [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
+
+# MIXINS
 
 #### Building Off of Bootstrap
 ```scss
@@ -40,12 +46,7 @@ aside.primary {
 }
 ```
 
-#### Resources
+#### Mixin Resources
 * [Responsive Desing: Helpful SASS mixins](https://responsivedesign.is/articles/helpful-sass-mixins/)
 * [Simple SASS mixins to handle responsive breakpoints](https://medium.com/developing-with-sass/creating-a-dead-simple-sass-mixin-to-handle-responsive-breakpoints-889927b37740)
 
-# Sass 
-* [SCSS Tutorial](https://www.youtube.com/watch?v=_a5j7KoflTs)
-* [7 Sass techniques to help you write better code](https://www.devbridge.com/articles/7-sass-techniques-to-help-you-write-better-code/)
-* [Structuring your Sass Projects](https://itnext.io/structuring-your-sass-projects-c8d41fa55ed4)
-* [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
