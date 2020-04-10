@@ -1,5 +1,5 @@
 ### [HOME](https://github.com/kitiya/react-29/wiki)<br/>
-### [Web Dev Resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
+### [Resources](https://github.com/kitiya/react-29/wiki/Other-Resources)<br>
 
 ### React
 [Setup a React Project](https://github.com/kitiya/react-29/wiki/Setup-a-React-Project)<br>
