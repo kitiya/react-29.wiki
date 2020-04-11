@@ -18,6 +18,14 @@
 * [CSS Patterns](https://leaverou.github.io/css3patterns/)
 * [CSS Specificity Calculator](https://specificity.keegan.st/)
 
+
+### Logo
+* [Logo File](https://docs.google.com/presentation/d/1A7aj8CPfkfXNlOVANJ9csLYvsnts7RmIUGtg2ujE_zc/edit#slide=id.g8336217f08_2_8)
+* Transparent background
+  * [Online PNG tools](https://onlinepngtools.com/create-transparent-png)
+  * [Lunapic](https://www7.lunapic.com/editor/?action=transparent)
+  * [Remove bg](https://www.remove.bg/)
+
 ### Images
 * [Lorem Picsum](https://picsum.photos/)
 * [unDraw: Open-source illustrations](https://undraw.co/)
