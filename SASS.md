@@ -53,12 +53,14 @@ aside.primary {
 ## Responsive Font Size
 * [Using a Mixin to Take the Math out of Responsive Font Sizes](https://css-tricks.com/using-a-mixin-to-take-the-math-out-of-responsive-font-sizes/#article-header-id-2)
 
+First and foremost, RFS needs to be installed on the project. It’s available in npm and Yarn:
 ```
 npm install rfs
 ```
 
 **styles.scss**
 ```scss
+/* import the rfs mixin */
 @import "~rfs/scss";
 
 body {
@@ -79,3 +81,4 @@ h3 {
   @include font-size(1.5rem);
 }
 ```
+Both `px` and `rem` units are also supported. If a value without a unit is passed, `px` is used by default. The font sizes are always rendered in `rem` (in combination with `vw`) to make sure the font sizes also increase when the default font size is increased in the browser (this is a feature often used by visually impaired people).
