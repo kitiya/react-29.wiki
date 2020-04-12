@@ -52,3 +52,30 @@ aside.primary {
 
 ## Responsive Font Size
 * [Using a Mixin to Take the Math out of Responsive Font Sizes](https://css-tricks.com/using-a-mixin-to-take-the-math-out-of-responsive-font-sizes/#article-header-id-2)
+
+```
+npm install rfs
+```
+
+**styles.scss**
+```scss
+@import "~rfs/scss";
+
+body {
+  @include font-size(20px);
+  @include font-size(1.125rem);
+}
+
+h1 {
+  @include font-size(50px);
+  @include font-size(4.5rem);
+}
+h2 {
+  @include font-size(40px);
+  @include font-size(3.75rem);
+}
+h3 {
+  @include font-size(30px);
+  @include font-size(1.5rem);
+}
+```
