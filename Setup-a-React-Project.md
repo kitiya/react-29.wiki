@@ -74,6 +74,13 @@ It allows you to natively compile `.scss` files to `.css` at incredible speed an
 npm install --save node-sass
 ```
 
+### Responsive Font Sizes
+[Responsive Font Size (RFS)](https://css-tricks.com/using-a-mixin-to-take-the-math-out-of-responsive-font-sizes/) is an engine that automatically calculates and updates the `font-size` property on elements based on the dimensions of the browser viewport.
+```
+npm install rfs
+```
+
+
 # Installing Redux and Related Dependencies
 ## Redux
 A Predictable State Container for JS Apps
