@@ -5,7 +5,7 @@
 * [css-tricks: Sass Techniques from the Trenches](https://css-tricks.com/sass-techniques-from-the-trenches/)
 
 # MIXINS
-
+* GitHub: [Bootstrap Mixins](https://github.com/twbs/bootstrap/tree/master/scss/mixins)
 #### Building Off of Bootstrap
 ```scss
 @mixin breakpoint($class) {
