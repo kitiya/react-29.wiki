@@ -46,6 +46,18 @@ aside.primary {
 }
 ```
 
+#### Breakpoints
+
+ 
+| Size | Bootstrap | Material UI | Kitiya |
+|:--:|:--:|:--:|:--:|
+| xs | 767 | 0 | 599 |
+| sm | 768 | 600 | 600 |
+| md | 992 | 960 | 900 |
+| lg | 1200 | 1280 | 1200 |
+| xl | 1800 | 1920 | 1800 |
+
+
 #### Mixin Resources
 * [Responsive Desing: Helpful SASS mixins](https://responsivedesign.is/articles/helpful-sass-mixins/)
 * [Simple SASS mixins to handle responsive breakpoints](https://medium.com/developing-with-sass/creating-a-dead-simple-sass-mixin-to-handle-responsive-breakpoints-889927b37740)
