@@ -61,6 +61,13 @@ ReactDOM.render(<App />, document.getElementById("root"));
 npm install --save react-router-dom
 ```
 
+
+### React Router Hash Link
+[`react-router-hash-link`](https://www.npmjs.com/package/react-router-hash-link) is a solution to React Router's issue of not scrolling to `#hash-fragments` when using the `<Link>` component to navigate.
+```
+npm install --save react-router-hash-link
+```
+
 ## axios
 ```
 npm install --save axios
