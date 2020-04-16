@@ -63,7 +63,7 @@ npm install --save react-router-dom
 
 
 ### React Router Hash Link
-[`react-router-hash-link`](https://www.npmjs.com/package/react-router-hash-link) is a solution to React Router's issue of not scrolling to `#hash-fragments` when using the `<Link>` component to navigate.
+[`react-router-hash-link`](https://www.npmjs.com/package/react-router-hash-link) is a solution to React Router's issue of not scrolling to `#hash-fragments` when using the `<Link>` component to navigate. See [StackOverflow](https://stackoverflow.com/questions/48223566/using-anchor-tags-in-react-router-4).
 ```
 npm install --save react-router-hash-link
 ```
