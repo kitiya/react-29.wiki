@@ -79,3 +79,7 @@
 * [Andrei: Web Dev Resource](https://zerotomastery.io/resources/)
 * [Students: Web Dev Resource](https://zero-to-mastery.github.io/resources/)
 * [Portfolio: simplefolio](https://github.com/cobidev/simplefolio)
+
+
+# Article
+* [10 Extraordinary GitHub Repos for All Developers](https://medium.com/better-programming/10-extraordinary-github-repos-for-all-developers-939cdeb28ad0)
