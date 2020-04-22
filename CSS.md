@@ -77,6 +77,10 @@
 * [CSS Selector Exercise](https://flukeout.github.io/)
 * [Codepip: Learn to code by playing games](https://codepip.com/)
 
-### CSS 3RD PARTY LIBRARIES
+### CSS 3RD Party Libraries
 * [Bootstrap SCSS Repo](https://github.com/twbs/bootstrap/tree/v4-dev/scss)
 * [Tachyons: lightweight CSS library](http://tachyons.io/)
+
+
+### Naming Convention for CSS Classes
+* [The BEM naming convention](https://youtu.be/SLjHSVwXYq4) | [Official website](http://getbem.com/introduction/)
