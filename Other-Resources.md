@@ -32,6 +32,7 @@
 
 # React Projects 
 * [Memory Game](https://github.com/fontainm/React-MemoryGame)
+* [A list of websites for design inspiration](https://www.reddit.com/r/webdev/comments/g4nk65/never_run_out_of_inspiration_for_your_projects/)
 * [Beach Resorts](https://www.youtube.com/watch?v=ScDWrogElmo) | [Github](https://github.com/john-smilga/setup-files-react-beach-resort/blob/master/App.css)
 * [6 Fun React Project Ideas](https://daveceddia.com/react-practice-projects/)
 * [Scrimba](https://scrimba.com/g/greact)
