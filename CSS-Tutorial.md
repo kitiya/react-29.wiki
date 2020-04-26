@@ -18,6 +18,10 @@ grid-template-columns: repeat(4, 1fr); /* general usage */
 grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* more responsive approach */
 grid-template-rows: 1fr;
 grid-gap: 10px;
+
+/*to center grid items horizontally, using 'auto-fit'*/
+grid-template-columns: repeat(auto-fit, minmax(50px, 1fr));
+justify-items: center;
 }
 ```
 
