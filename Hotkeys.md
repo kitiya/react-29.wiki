@@ -5,6 +5,7 @@
 | `Command + ~` | switch between windows of an application |
 | `CTRL + Tab` | move forward through tabs (in the same window) |
 | `CTRL + Shift + Tab` | move backward through tabs (in the same window) |
+| `Cmd+Opt+J` | open on the Console tab |
 
 # VS Code
 | Hotkey | Desc |
