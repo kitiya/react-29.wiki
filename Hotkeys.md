@@ -6,6 +6,7 @@
 | `CTRL + Tab` | move forward through tabs (in the same window) |
 | `CTRL + Shift + Tab` | move backward through tabs (in the same window) |
 | `Cmd+Opt+J` | open on the Console tab |
+| `Command + Shift + Period` | toggling hidden files |
 
 # VS Code
 | Hotkey | Desc |
