@@ -58,3 +58,27 @@ npm list --depth=0  // view packages without their dependencies
 
 * `rm <file>`
 * `rm -r <folder>`
+
+
+# Troubleshooting
+## `zsh`: command not found
+
+### Overview
+* `zsh`: command not found after moving over to `zsh` following the Catalina upgrade
+* Got the error above when running `$ nvm --version` command, 
+
+### [To Fix](https://github.com/nvm-sh/nvm/issues/576#issuecomment-469652087):
+* Step 1 - the `~/.zshrc` file need add some config:
+```
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && . "$NVM_DIR/nvm.sh" # This loads nvm
+[ -s "$NVM_DIR/bash_completion" ] && . "$NVM_DIR/bash_completion" # This loads nvm bash_completion
+
+```
+
+* Step 2 - Run the command below:
+```
+$ source ~/.zshrc
+```
+
+Note: [GitHub: NVM](https://github.com/nvm-sh/nvm)
