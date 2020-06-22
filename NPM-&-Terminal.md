@@ -81,4 +81,9 @@ export NVM_DIR="$HOME/.nvm"
 $ source ~/.zshrc
 ```
 
+* Step 3 - Run the following command
+```
+$ nvm install node --reinstall-packages-from=$(nvm current)
+```
+
 Note: [GitHub: NVM](https://github.com/nvm-sh/nvm)
