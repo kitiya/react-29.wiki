@@ -1,10 +1,24 @@
-# [Merge a Git branch into master](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)
+# Git Branching
+### Creating a new branch & switching branches | [Link](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+``` 
+$ git branch <branch>
+$ git checkout <branch>
+
+$ git checkout -b <branch> // create and checkout
+```
+
+### Push a new local branch to a remote Git repo | [Link](https://stackoverflow.com/questions/2765421/how-do-i-push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too)
+```
+$ git push -u origin <branch>
+```
+
+### Merge a Git branch into master | [Link](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)
 The best (and safest) way to merge a Git branch into master:
 ```
-git checkout master
-git pull origin master
-git merge test
-git push origin master
+$ git checkout master
+$ git pull origin master
+$ git merge test
+$ git push origin master
 ```
 
 # [Deploy a React App on Github Page](https://create-react-app.dev/docs/deployment#github-pages)
