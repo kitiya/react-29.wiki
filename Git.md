@@ -9,7 +9,13 @@ $ git checkout -b <branch> // create and checkout
 
 ### Push a new local branch to a remote Git repo | [Link](https://stackoverflow.com/questions/2765421/how-do-i-push-a-new-local-branch-to-a-remote-git-repository-and-track-it-too)
 ```
+$ git remote add origin <https://github.com/user_name/project_name.git>
 $ git push -u origin <branch>
+```
+
+#### Other Git Commands
+```
+$ git config user.email
 ```
 
 ### Merge a Git branch into master | [Link](https://stackoverflow.com/questions/5601931/what-is-the-best-and-safest-way-to-merge-a-git-branch-into-master)
